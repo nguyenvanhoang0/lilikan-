@@ -16,4 +16,6 @@
 
 ## Lệnh
 
-P-W01 điền: `check`, `lint`, `build`, `test`.
+Cài bằng `pnpm install --frozen-lockfile`, mở bằng `pnpm dev`.
+
+Trước khi bàn giao, chạy `pnpm run check`, `pnpm run lint`, `pnpm run build` và `pnpm run test` theo thứ tự.
