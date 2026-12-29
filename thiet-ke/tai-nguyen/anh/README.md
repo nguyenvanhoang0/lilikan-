@@ -16,4 +16,4 @@ Chủ dự án cung cấp ngày 29/12/2026. Đây là tệp gốc, chưa nén: �
 | [`giay-ghi-chu/vang-reu-cam.png`](giay-ghi-chu/vang-reu-cam.png) | Ba tờ: vàng, rêu, cam. Nền trong suốt | 1726 × 911 | Ba tờ giấy nhớ nhiều màu-4.png |
 | [`tinh-vat/qua-mong-va-la.png`](tinh-vat/qua-mong-va-la.png) | Tĩnh vật: quả mọng đỏ, bó lá, bình gốm, dao gỗ | 1620 × 971 | 8dff3219-2cde-4f64-a395-3647cbbfd727.png |
 
-**Nguồn:** ảnh trong `ban-ve/` và `giay-ghi-chu/` tạo bằng ChatGPT (theo thông tin ghi trong tệp). Ảnh trong `tinh-vat/` không có thông tin nguồn, cần chủ dự án ghi thêm trước khi dùng trên trang.
+**Nguồn:** chủ dự án tạo tất cả bằng ChatGPT. Ảnh trong `tinh-vat/` được sao chép thay vì tải xuống nên tệp không kèm thông tin nguồn; chủ dự án xác nhận ngày 29/12/2026.
