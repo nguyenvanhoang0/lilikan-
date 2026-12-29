@@ -1,6 +1,8 @@
 # Kho web Lilikan · Hướng dẫn cho người và AI viết mã
 
-Đọc theo thứ tự, ở kho [Lilikan](https://github.com/nguyenvanhoang0/Lilikan):
+**Phiếu P-W14 trở đi:** mọi thứ ở kho này, bắt đầu từ [`thiet-ke/README.md`](thiet-ke/README.md); phiếu ý tưởng P-W22 đến P-W27 đọc thêm [`thiet-ke/y-tuong.md`](thiet-ke/y-tuong.md).
+
+**Các phiếu P-W khác:** đọc theo thứ tự, ở kho [Lilikan](https://github.com/nguyenvanhoang0/Lilikan):
 
 1. `docs/web/README.md`: công nghệ, quy tắc nội dung, nhận diện, mức phải đạt.
 2. `docs/web/nhan-phieu.md`: cách nhận phiếu, mở PR, bàn giao.
