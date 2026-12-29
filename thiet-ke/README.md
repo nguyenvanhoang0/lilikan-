@@ -1,6 +1,6 @@
 # Web đợt 2 · Tám mẫu trang chủ theo thể loại
 
-- **Tạo lúc** 2026-12-29 10:40 (UTC+07:00)
+- **Tạo lúc** 2026-12-29 10:20 (UTC+07:00)
 - **Lệnh** Chủ dự án 29/12 10:13: làm vòng hai, thiết kế theo nhiều thể loại truyện, đặt ở kho này thay cho kho app.
 
 Đợt 1 có ba mẫu (P-W02, P-W03, P-W04) ở kho Lilikan. Ba mẫu ấy sạch và dễ đọc nhưng gần giống nhau. Đợt này mỗi mẫu là **thế giới của một thể loại**: người viết thể loại đó mở trang ra là thấy mình.
