@@ -1,6 +1,6 @@
 # P-W15 · Mẫu trang chủ · Cổ tích
 
-- **Tạo lúc** 2026-12-29 10:40 (UTC+07:00)
+- **Tạo lúc** 2026-12-29 10:20 (UTC+07:00)
 - **Đợt** Web đợt 2 · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
 - **Lệnh** Chủ dự án 29/12 10:13: thiết kế web vòng hai theo nhiều thể loại, đặt ở kho `lilikan-`.
 
