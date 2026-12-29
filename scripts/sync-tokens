@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 
 TOKENS = Path(__file__).with_name("tokens.css")
+CONTROL = {"sang": "#77857d", "giay_am": "#7a8274", "nga": "#7a887d", "dong_co": "#76857b", "dark": "#8c9c92"}
 NAMES = ["bg", "paper", "text", "text-muted", "line", "accent", "on-accent", "warm", "selected", "error", "error-bg"]
 
 
@@ -31,7 +32,6 @@ def block(values, dark, pad="  "):
     return "\n".join(lines)
 
 
-CONTROL = {"sang": "#77857d", "giay_am": "#7a8274", "nga": "#7a887d", "dong_co": "#76857b", "dark": "#8c9c92"}
 def main():
     all_themes = themes()
     parts = ["/* Sinh bằng dung.py từ app/src/lib/ui/token/tokens.css. Không sửa tay. */"]

@@ -16,10 +16,11 @@ const { title } = Astro.props;
         const root = document.documentElement;
         try {
           const saved = localStorage.getItem("theme");
-          if (saved) root.dataset.chuDe = saved;
+          if (["sang", "giay_am", "nga", "dong_co", "dark"].includes(saved))
+            root.dataset.chuDe = saved;
         } catch {}
         document.addEventListener("DOMContentLoaded", () => {
-          const select = document.querySelector("select");
+          const select = document.querySelector("header select");
           select.value = root.dataset.chuDe || "";
           select.hidden = false;
           select.onchange = () => {

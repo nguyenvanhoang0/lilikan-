@@ -137,3 +137,11 @@ test.describe("Không JavaScript", () => {
     await expect(page.locator("h1")).toHaveText("Tải");
   });
 });
+
+test("Nhảy tới nội dung bằng bàn phím", async ({ page }) => {
+  await page.goto("/");
+  const skip = page.locator(".skip");
+  await skip.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("main")).toBeFocused();
+});
