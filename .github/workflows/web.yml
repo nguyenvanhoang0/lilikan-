@@ -17,4 +17,14 @@ jobs:
       - run: pnpm run lint
       - run: pnpm run build
       - run: pnpm exec playwright install --with-deps chromium firefox webkit
+      - name: Ca đỏ P-W01 thêm 60 KiB vào bản dựng tạm
+        run: |
+          python3 - <<'PY'
+          import random
+          from pathlib import Path
+          data = '//'+''.join(random.Random(1).choices(''.join(map(chr, range(32, 127))), k=61438))
+          Path('dist/probe.js').write_text(data)
+          p = Path('dist/index.html')
+          p.write_text(p.read_text().replace('</head>', '<script src="/probe.js"></script></head>'))
+          PY
       - run: pnpm run test
