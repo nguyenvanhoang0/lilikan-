@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Trích từ dung.py của Lilikan, commit 4aba9ceb76276fe58f05cf2ec956d802e6106e5b."""
+import sys
+import re
+from pathlib import Path
+
+TOKENS = Path(__file__).with_name("tokens.css")
+NAMES = ["bg", "paper", "text", "text-muted", "line", "accent", "on-accent", "warm", "selected", "error", "error-bg"]
+
+
+def themes():
+    css = re.sub(r"/\*.*?\*/", "", TOKENS.read_text(encoding="utf-8"), flags=re.S)
+    css = css.split("@media (prefers-color-scheme: dark)")[0]
+    out = {name: {} for name in CONTROL}
+    for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+        if "[data-kieu]" not in selector:
+            continue
+        for theme in out:
+            if f'data-chu-de="{theme}"' in selector:
+                out[theme].update(re.findall(r"--color-([\w-]+):\s*([^;]+);", body))
+    for theme, values in out.items():
+        missing = [n for n in NAMES if n not in values]
+        assert not missing, (theme, missing)
+        values["control-line"] = CONTROL[theme]
+    return out
+
+
+def block(values, dark, pad="  "):
+    lines = [f"{pad}color-scheme: {'dark' if dark else 'light'};"]
+    lines += [f"{pad}--color-{n}: {values[n]};" for n in [*NAMES, "control-line"]]
+    return "\n".join(lines)
+
+
+CONTROL = {"sang": "#77857d", "giay_am": "#7a8274", "nga": "#7a887d", "dong_co": "#76857b", "dark": "#8c9c92"}
+def main():
+    all_themes = themes()
+    parts = ["/* Sinh bằng dung.py từ app/src/lib/ui/token/tokens.css. Không sửa tay. */"]
+    parts.append(":root {\n" + block(all_themes["sang"], False) + "\n}")
+    parts.append("@media (prefers-color-scheme: dark) {\n  :root {\n" + block(all_themes["dark"], True, "    ") + "\n  }\n}")
+    for theme, values in all_themes.items():
+        parts.append(f':root[data-chu-de="{theme}"] {{\n' + block(values, theme == "dark") + "\n}")
+    target = Path("src/styles/mau-sac.css")
+    css = "\n\n".join(parts) + "\n"
+    if "--check" in sys.argv:
+        if target.read_text(encoding="utf-8") != css:
+            sys.exit("Màu sai nguồn. Chạy scripts/sync-tokens")
+    else:
+        target.write_text(css, encoding="utf-8")
+
+
+main()

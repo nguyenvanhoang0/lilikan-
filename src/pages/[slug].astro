@@ -1,0 +1,12 @@
+---
+import Frame from "../components/Frame.astro";
+import { pages } from "../components/navigation";
+export function getStaticPaths() {
+  return pages.map(({ slug, title }) => ({
+    params: { slug },
+    props: { title },
+  }));
+}
+---
+
+<Frame title={Astro.props.title} />
