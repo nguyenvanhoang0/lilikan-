@@ -5,7 +5,7 @@
 
 Đợt 1 có ba mẫu (P-W02, P-W03, P-W04) ở kho Lilikan. Ba mẫu ấy sạch và dễ đọc nhưng gần giống nhau. Đợt này mỗi mẫu là **thế giới của một thể loại**: người viết thể loại đó mở trang ra là thấy mình.
 
-Mọi thứ của đợt 2 nằm trong thư mục `thiet-ke/` này: phiếu, tài nguyên, mẫu nộp. Không cần mở kho app.
+Mọi thứ của đợt 2 nằm trong thư mục `thiet-ke/` này: phiếu, tài nguyên, tài liệu, mẫu nộp. Không cần mở kho app.
 
 ## 1. Các phiếu
 
@@ -19,6 +19,8 @@ Mọi thứ của đợt 2 nằm trong thư mục `thiet-ke/` này: phiếu, tà
 | [P-W19](phieu/P-W19-vien-tuong.md) | Khoa học viễn tưởng | Nhật ký trực trạm trên một quỹ đạo | «Trạm Mù U gọi về» |
 | [P-W20](phieu/P-W20-kinh-di.md) | Kinh dị | Mặt bằng ngôi nhà, đếm cửa | «Nhà chín cửa» |
 | [P-W21](phieu/P-W21-kiem-hiep.md) | Kiếm hiệp | Một nét đao vạch chéo trang | «Đao gãy qua sông» |
+
+**Thêm sáu phiếu ý tưởng, P-W22 đến P-W27** (29/12 23:05): người làm đọc tài liệu của Lilikan rồi tự chọn ý. Cách làm, danh sách và prompt ở [y-tuong.md](y-tuong.md); tài liệu chép sẵn ở [`tai-lieu/`](tai-lieu/README.md).
 
 Tám phiếu độc lập, nhận song song. **Một phiên chỉ làm một phiếu** và không xem mẫu của phiếu khác, kể cả ba mẫu đợt 1, để tám bản không kéo về giống nhau.
 
