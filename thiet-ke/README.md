@@ -24,6 +24,8 @@ Mọi thứ của đợt 2 nằm trong thư mục `thiet-ke/` này: phiếu, tà
 
 **Đợt 3, P-W28 đến P-W36** (30/12 08:45): mỗi nhu cầu tìm kiếm một trang, thêm một mẫu trang chủ và bộ sơ đồ vẽ lại. Cách làm, danh sách và prompt ở [trang-nhu-cau.md](trang-nhu-cau.md).
 
+**Đợt 4, P-W37 đến P-W49** (30/12 10:21) đứng riêng ở [`khong-khi/`](../khong-khi/README.md), có quy tắc của chính nó.
+
 Tám phiếu độc lập, nhận song song. **Một phiên chỉ làm một phiếu** và không xem mẫu của phiếu khác, kể cả ba mẫu đợt 1, để tám bản không kéo về giống nhau.
 
 ## 2. Tài nguyên

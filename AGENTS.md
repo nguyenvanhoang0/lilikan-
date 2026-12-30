@@ -1,6 +1,8 @@
 # Kho web Lilikan · Hướng dẫn cho người và AI viết mã
 
-**Phiếu P-W14 trở đi:** mọi thứ ở kho này, bắt đầu từ [`thiet-ke/README.md`](thiet-ke/README.md) và [`thiet-ke/giong-ke.md`](thiet-ke/giong-ke.md); phiếu ý tưởng P-W22 đến P-W27 đọc thêm [`thiet-ke/y-tuong.md`](thiet-ke/y-tuong.md); đợt 3, P-W28 đến P-W36, đọc thêm [`thiet-ke/trang-nhu-cau.md`](thiet-ke/trang-nhu-cau.md).
+**Đợt 4, phiếu P-W37 đến P-W49:** chỉ đọc [`khong-khi/README.md`](khong-khi/README.md) và phiếu của mình trong `khong-khi/phieu/`. Đợt này đứng riêng, không theo quy tắc trong `thiet-ke/`.
+
+**Phiếu P-W14 đến P-W36:** mọi thứ ở kho này, bắt đầu từ [`thiet-ke/README.md`](thiet-ke/README.md) và [`thiet-ke/giong-ke.md`](thiet-ke/giong-ke.md); phiếu ý tưởng P-W22 đến P-W27 đọc thêm [`thiet-ke/y-tuong.md`](thiet-ke/y-tuong.md); đợt 3, P-W28 đến P-W36, đọc thêm [`thiet-ke/trang-nhu-cau.md`](thiet-ke/trang-nhu-cau.md).
 
 **Các phiếu P-W khác:** đọc theo thứ tự, ở kho [Lilikan](https://github.com/nguyenvanhoang0/Lilikan):
 
