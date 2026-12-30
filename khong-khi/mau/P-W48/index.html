@@ -96,7 +96,7 @@ h1 {
   width: max-content;
   gap: .48em;
   color: var(--mist);
-  font-size: .82rem;
+  font-size: .85rem;
   font-weight: 400;
 }
 .status::before {
@@ -173,6 +173,197 @@ h1 {
   .meta {gap: .65em; min-height: 1.6em}
 }
 
+/* Tháng sáu, mỗi ô là một ngày. */
+.month, .key, .key > span, .entry, .target, .edition, .notice, footer {
+  display: flex;
+  align-items: center;
+}
+.month {justify-content: space-between; padding-block: 34px 23px}
+.month h3 {font: 500 clamp(28px, 2.5vw, 43px)/1.3 var(--display); letter-spacing: -.038em}
+.month h3 span {font: 400 .51em "Be Vietnam Pro", sans-serif; color: var(--mist); letter-spacing: 0; margin-left: .3em}
+.key {gap: 1.8em; font-size: 15px}
+.key b {display: none}
+.key > span > span::first-letter {text-transform: uppercase}
+.key > span, .entry {gap: .6em}
+.done {--marker: #a1cefa; color: var(--marker)}
+.pending {--marker: var(--moon); color: var(--marker)}
+.done i, .pending i {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 1.02em;
+  height: 1.02em;
+  flex-shrink: 0;
+}
+.done i {background: var(--marker)}
+.done i::before {
+  content: "";
+  width: .46em;
+  height: .24em;
+  margin-top: -.09em;
+  border: solid var(--night);
+  border-width: 0 0 1.8px 1.8px;
+  transform: rotate(-45deg);
+}
+.pending i {border: 1.7px solid var(--marker)}
+.hidden, .short {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(15px, calc(1.16 * var(--unit)), 19px);
+}
+th, td {
+  text-align: left;
+  padding: calc(1.12 * var(--unit));
+  font-weight: 400;
+}
+th {
+  padding-block: 8px 14px;
+  color: var(--mist);
+  font-size: .9em;
+}
+td {
+  border: 1px solid var(--line);
+  color: var(--mist);
+  vertical-align: top;
+  height: clamp(88px, calc(7.2 * var(--unit)), 130px);
+}
+td.done {background-color: #112849}
+td.pending {background-color: #1a3051}
+.date {font-weight: 600}
+.entry {font-size: .91em; margin-top: 1.2em; font-weight: 600; gap: .36em}
+.entry i {margin-right: .25em}
+td.upcoming {
+  position: relative;
+  background: linear-gradient(-45deg, var(--night) 16px, #cb934b 16px, #edb963 32px, var(--moon) 32px);
+  color: var(--night);
+  --marker: var(--night);
+}
+.upcoming::after {
+  content: "";
+  position: absolute;
+  top: 1.1em;
+  right: 1em;
+  background: currentColor;
+  width: 1.2em;
+  height: 1.2em;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
+td.goal {
+  vertical-align: middle;
+  padding: 0;
+  background: radial-gradient(ellipse 69% 240% at 110% 135%, #2e5682, transparent), #0c203f;
+}
+.target {gap: 1.1em; padding-inline: 6%; color: var(--moon)}
+.quill {height: auto; width: 2.8em}
+.target h3 {font-size: 1em; font-weight: 400; color: var(--paper)}
+.rule {flex: 1; border-bottom: 1px dashed #667b9e}
+.target p {font: 500 1.85em/1.3 var(--display); letter-spacing: -.025em}
+
+.record {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  padding-block: calc(4.3 * var(--unit));
+}
+.edition, .notice p {
+  margin-top: .43em;
+  font: 450 clamp(22px, calc(2.12 * var(--unit)), 36px)/1.35 var(--display);
+  letter-spacing: -.03em;
+}
+.edition {gap: 1.05em}
+.chapter {display: inline-flex; position: relative}
+select {
+  font: inherit;
+  letter-spacing: inherit;
+  background: var(--night);
+  border: none;
+  padding: 0 1em .06em 0;
+  appearance: none;
+  color: var(--moon);
+  opacity: 1;
+}
+select:enabled {cursor: pointer; box-shadow: 0 1px #e6c780aa}
+select:hover:enabled {color: var(--paper); box-shadow: 0 2px currentColor}
+select:focus-visible {outline: 2px solid var(--moon); outline-offset: 6px}
+.chapter:has(select:enabled)::after {
+  content: "";
+  position: absolute;
+  width: .32em;
+  height: .32em;
+  right: .11em;
+  top: .42em;
+  transform: rotate(45deg);
+  border: solid var(--moon);
+  border-width: 0 2px 2px 0;
+  pointer-events: none;
+}
+.notice {gap: 1.55em; padding-left: 10%; border-left: 1px solid var(--line)}
+.pen {width: calc(3.9 * var(--unit)); color: var(--moon)}
+footer {
+  border-top: 1px solid var(--line);
+  position: relative;
+  justify-content: space-between;
+  padding-block: 38px;
+  color: var(--mist);
+  font-size: .94rem;
+}
+footer .brand strong {color: var(--paper); font-size: 23px}
+footer svg {position: absolute; left: 50%; transform: translateX(-50%); color: var(--moon)}
+
+@media (max-width: 1100px) {
+  .entry {font-size: 13px; gap: .26em}
+  td, th {padding-inline: 1vw}
+  .entry i {font-size: 12px; margin-right: 0}
+  .notice {gap: .9em; padding-left: 6%}
+  .edition {gap: .85em}
+  footer svg {position: static; transform: none}
+}
+@media (max-width: 945px) {
+  th {font-size: 13px}
+  .entry-name {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)}
+  .entry {gap: .36em; font-size: 14px; margin-top: .95em}
+  .entry i {font-size: inherit}
+  .entry::before {content: "Ch."; margin-right: -.16em; order: -1}
+  .entry i {order: -2}
+  td.upcoming {background: var(--moon)}
+  .edition, .notice p {font-size: 2.64vw}
+  .meta {gap: .6em}
+  .notice {gap: 1vw}
+  .edition {gap: 2vw}
+}
+@media (max-width: 700px) {
+  .month {display: block; padding-block: 26px 14px}
+  .month h3 {font-size: clamp(24px, 6.6vw, 30px)}
+  .month h3 span {font-size: .55em; margin-left: .1em}
+  .key {margin-top: 12px; font-size: clamp(12px, 3.33vw, 14px); gap: 1.45em}
+  .key > span {gap: .5em}
+  .key b {font-weight: inherit; display: inline}
+  .weekday, .entry::before {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)}
+  .short {position: static; width: auto; height: auto; overflow: visible; clip-path: none}
+  td, th {padding: 8px 0; text-align: center}
+  td {font-size: 14px; height: 66px}
+  .entry {font-size: 12px; margin-top: 6px; justify-content: center}
+  .upcoming::after {display: none}
+  .target {display: grid; grid-template-columns: auto 1fr; text-align: left; padding-inline: 8%; gap: 0 6%}
+  .rule {display: none}
+  .quill {width: 2.55em; grid-row: 1 / 3}
+  .target h3 {font-size: 12px}
+  .target p {font-size: 19px; white-space: nowrap}
+  .record {display: block; padding-block: 34px}
+  .edition, .notice p {font-size: clamp(19px, 5.4vw, 29px)}
+  .edition {justify-content: space-between}
+  select {min-height: 44px}
+  .chapter:has(select:enabled)::after {top: 37%}
+  .notice {margin-top: 28px; border: 0; padding: 0; gap: 16px}
+  .pen {width: 36px; order: 2; margin-left: auto}
+  footer {display: grid; grid-template-columns: 1fr auto; gap: 12px; padding-block: 25px 40px}
+  footer svg {width: 80px}
+  footer p {font-size: 13px; grid-column: 1 / -1}
+}
+
   </style>
   <style>
 /* Phông chữ và tranh nhúng để xem ngoại tuyến. */
@@ -243,9 +434,152 @@ h1 {
           </svg></time></p>
         </div>
       </div>
-      <!-- rest -->
+            <div class="month">
+        <h3 id="month-label">Tháng 6 <span>2026</span></h3>
+        <div class="key" aria-hidden="true">
+          <span class="done"><i></i><span><b>Chương </b>đã đăng</span></span>
+          <span class="pending"><i></i><span><b>Chương </b>chờ đăng</span></span>
+        </div>
+      </div>
+      <table aria-labelledby="month-label">
+        <thead>
+          <tr>
+            <th scope="col"><span class="weekday">Thứ Hai</span><span class="short" aria-hidden="true">T2</span></th>
+            <th scope="col"><span class="weekday">Thứ Ba</span><span class="short" aria-hidden="true">T3</span></th>
+            <th scope="col"><span class="weekday">Thứ Tư</span><span class="short" aria-hidden="true">T4</span></th>
+            <th scope="col"><span class="weekday">Thứ Năm</span><span class="short" aria-hidden="true">T5</span></th>
+            <th scope="col"><span class="weekday">Thứ Sáu</span><span class="short" aria-hidden="true">T6</span></th>
+            <th scope="col"><span class="weekday">Thứ Bảy</span><span class="short" aria-hidden="true">T7</span></th>
+            <th scope="col"><span class="weekday">Chủ nhật</span><span class="short" aria-hidden="true">CN</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td class="done">
+              <span class="date">4</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 37<span class="hidden">, đã đăng</span></span>
+            </td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <td class="done">
+              <span class="date">8</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 38<span class="hidden">, đã đăng</span></span>
+            </td>
+            <td>9</td>
+            <td>10</td>
+            <td class="done">
+              <span class="date">11</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 39<span class="hidden">, đã đăng</span></span>
+            </td>
+            <td>12</td>
+            <td>13</td>
+            <td>14</td>
+          </tr>
+          <tr>
+            <td class="done">
+              <span class="date">15</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 40<span class="hidden">, đã đăng</span></span>
+            </td>
+            <td>16</td>
+            <td>17</td>
+            <td class="pending upcoming">
+              <span class="date">18</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 41<span class="hidden">, chờ đăng</span></span>
+            </td>
+            <td>19</td>
+            <td>20</td>
+            <td>21</td>
+          </tr>
+          <tr>
+            <td class="pending">
+              <span class="date">22</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 42<span class="hidden">, chờ đăng</span></span>
+            </td>
+            <td>23</td>
+            <td>24</td>
+            <td class="pending">
+              <span class="date">25</span>
+              <span class="entry"><i aria-hidden="true"></i><span class="entry-name">Chương</span> 43<span class="hidden">, chờ đăng</span></span>
+            </td>
+            <td>26</td>
+            <td>27</td>
+            <td>28</td>
+          </tr>
+          <tr>
+            <td>29</td>
+            <td>30</td>
+            <td colspan="5" class="goal">
+              <div class="target">
+                <svg class="quill" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                  <path d="M6 54Q16 35 42 17M12 44C14 28 25 11 55 5Q54 15 49 22L41 24L47 25L39 33L30 34L34 36Q25 42 12 44Z" fill="#ffdd911c"/>
+                  <path d="M12 52h32m3 0h6" stroke-dasharray="3 2"/>
+                </svg>
+                <h3>Mục tiêu mỗi ngày</h3>
+                <span class="rule"></span>
+                <p>800 tiếng</p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="wrap record" aria-labelledby="edition-label">
+      <div>
+        <div class="meta"><h2 id="edition-label">Bản đã đăng</h2><span class="status">Đang làm</span></div>
+        <div class="edition">
+          <span class="chapter">
+            <select aria-label="Chương đã đăng" disabled>
+              <option data-version="1" data-place="A">Chương 37</option>
+              <option data-version="2" data-place="B">Chương 38</option>
+              <option data-version="1" data-place="B">Chương 39</option>
+              <option data-version="2" data-place="A" selected>Chương 40</option>
+            </select>
+          </span>
+          <output aria-live="polite">Bản 2 · Nơi đăng A</output>
+        </div>
+      </div>
+      <div class="notice">
+        <svg aria-hidden="true" class="pen" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M21 17h-7a4 4 0 0 0-4 4v25a4 4 0 0 0 4 4h28a4 4 0 0 0 4-4v-8M18 42h7l27-27-7-7-27 27zM40 13l7 7M18 35l7 7"/>
+          <path d="m28 6 1.4 5.6L35 13l-5.6 1.4L28 20l-1.4-5.6L21 13l5.6-1.4z" fill="currentColor" stroke="none"/>
+        </svg>
+        <div>
+          <div class="meta"><h2>Nhắc khi sửa</h2><span class="status">Đang làm</span></div>
+          <p aria-live="polite">Độc giả đã đọc <span>Chương 40</span>.</p>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer class="wrap">
+    <div class="brand"><strong><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkxpbGlrYW4iPgogIDxwYXRoIGZpbGw9IiNGM0VGRTMiIGQ9Ik0xMCA5aDZhMiAyIDAgMCAxIDIgMnY0MmEyIDIgMCAwIDEtMiAyaC02YTIgMiAwIDAgMS0yLTJWMTFhMiAyIDAgMCAxIDItMlpNMjMgMjVoNmEyIDIgMCAwIDEgMiAydjI2YTIgMiAwIDAgMS0yIDJoLTZhMiAyIDAgMCAxLTItMlYyN2EyIDIgMCAwIDEgMi0yWk0zNiA5aDZhMiAyIDAgMCAxIDIgMnY0MmEyIDIgMCAwIDEtMiAyaC02YTIgMiAwIDAgMS0yLTJWMTFhMiAyIDAgMCAxIDItMlpNNDkgMjVoNmEyIDIgMCAwIDEgMiAydjI2YTIgMiAwIDAgMS0yIDJoLTZhMiAyIDAgMCAxLTItMlYyN2EyIDIgMCAwIDEgMi0yWiIvPgogIDxwYXRoIGZpbGw9IiNFMEFFOEEiIGQ9Ik0yMC41IDE0LjVhNS41IDUuNSAwIDEgMCAxMSAwYTUuNSA1LjUgMCAxIDAtMTEgMFpNNDYuNSAxNC41YTUuNSA1LjUgMCAxIDAgMTEgMGE1LjUgNS41IDAgMSAwLTExIDBaIi8+Cjwvc3ZnPgo=" width="32" height="32" alt="">Lilikan</strong></div>
+    <svg viewBox="0 0 104 28" width="104" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M11 8a6 6 0 1 0 0 12 7 7 0 0 1 0-12M31 6a8 8 0 0 0 0 16ZM73 6a8 8 0 0 1 0 16ZM93 8a6 6 0 1 1 0 12 7 7 0 0 0 0-12"/>
+      <path d="m52 2 2.5 9.5L64 14l-9.5 2.5L52 26l-2.5-9.5L40 14l9.5-2.5z"/>
+    </svg>
+    <p>Viết không cần mạng. Truyện nằm trên máy bạn.</p>
+  </footer>
+  <script>
+    // Giữ nguyên ví dụ đầu tiên khi trình duyệt không chạy mã.
+    const chapter = document.querySelector('select');
+    const edition = document.querySelector('output');
+    const reminder = document.querySelector('.notice p span');
+    function showEdition() {
+      const selected = chapter.selectedOptions[0];
+      edition.textContent = `Bản ${selected.dataset.version} · Nơi đăng ${selected.dataset.place}`;
+      reminder.textContent = selected.textContent;
+    }
+    chapter.addEventListener('change', showEdition);
+    chapter.disabled = false;
+    showEdition();
+  </script>
 </body>
 </html>
 <!--
