@@ -22,6 +22,8 @@ Mọi thứ của đợt 2 nằm trong thư mục `thiet-ke/` này: phiếu, tà
 
 **Thêm sáu phiếu ý tưởng, P-W22 đến P-W27** (29/12 23:05): người làm đọc tài liệu của Lilikan rồi tự chọn ý. Cách làm, danh sách và prompt ở [y-tuong.md](y-tuong.md); tài liệu chép sẵn ở [`tai-lieu/`](tai-lieu/README.md).
 
+**Đợt 3, P-W28 đến P-W36** (30/12 08:45): mỗi nhu cầu tìm kiếm một trang, thêm một mẫu trang chủ và bộ sơ đồ vẽ lại. Cách làm, danh sách và prompt ở [trang-nhu-cau.md](trang-nhu-cau.md).
+
 Tám phiếu độc lập, nhận song song. **Một phiên chỉ làm một phiếu** và không xem mẫu của phiếu khác, kể cả ba mẫu đợt 1, để tám bản không kéo về giống nhau.
 
 ## 2. Tài nguyên

@@ -8,7 +8,7 @@
 
 > **Một không gian sáng tác biết ghi nhớ.**
 
-Đặt nguyên câu này ở đầu trang. Không dùng «Mở Lilikan là có thể viết ngay.» làm câu giới thiệu nữa; ý mở máy là viết được vẫn kể được ở một phần khác.
+Đặt nguyên câu này ở đầu trang chủ. Trang theo nhu cầu (đợt 3) có tiêu đề riêng, câu này đứng cạnh tên Lilikan. Không dùng «Mở Lilikan là có thể viết ngay.» làm câu giới thiệu nữa; ý mở máy là viết được vẫn kể được ở một phần khác.
 
 **«Ghi nhớ» là nhớ điều gì:** Chương bạn đang dở, ý bạn vừa ghi, những buổi bạn đã ngồi viết. Đó là điều app làm được hôm nay. Nhớ nhân vật, quan hệ, thời gian của truyện là phần «Đang làm». App không có trí tuệ nhân tạo, không gửi truyện đi đâu; đừng để người xem hiểu nhầm.
 
