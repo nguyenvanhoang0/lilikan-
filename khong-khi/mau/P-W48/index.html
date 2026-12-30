@@ -14,21 +14,21 @@
   --mist: #bdcfe9;
   --line: #405778;
   --display: "Source Serif 4", Georgia, serif;
-  --unit: min(1vw, 18px);
+  --unit: min(1vw, 19.2px);
   color-scheme: dark;
   font: 400 100%/1.55 "Be Vietnam Pro", sans-serif;
   color: var(--paper);
   background: var(--night);
 }
 * {box-sizing: border-box}
-body, h1, h2, h3, p, figure {margin: 0}
-.wrap {width: min(85%, 1530px); margin-inline: auto}
+body, h1, h2, h3, p {margin: 0}
+.wrap {width: min(85%, 1632px); margin-inline: auto}
 svg {display: block}
 .cover {
   position: relative;
   height: calc(43.3333 * var(--unit));
   background: linear-gradient(transparent 92%, var(--night)), var(--horizon) center bottom / 100% 100% no-repeat;
-  max-width: 1800px;
+  max-width: 1920px;
   margin: auto;
 }
 .cover::before {
@@ -103,7 +103,8 @@ h1 {
   content: "";
   width: .56em;
   height: .56em;
-  border: 1.5px dashed currentColor;
+  border: 1px solid currentColor;
+  background: linear-gradient(90deg, currentColor 50%, transparent 50%);
   border-radius: 100%;
 }
 .summary p {
@@ -114,14 +115,14 @@ h1 {
 .next time {color: var(--moon); position: relative; margin-left: .29em}
 .next time svg {
   position: absolute;
-  width: 148%;
-  height: 126%;
-  left: -21%;
-  top: -7%;
-  transform: rotate(-5deg);
+  width: 154%;
+  height: 130%;
+  left: -25%;
+  top: -16%;
+  transform: rotate(-2deg);
 }
-@media (min-width: 1801px) {
-  .cover {box-shadow: inset 120px 0 95px -75px var(--night), inset -120px 0 95px -75px var(--night)}
+@media (min-width: 1921px) {
+  .cover {box-shadow: inset 124px 0 84px -45px var(--night), inset -124px 0 84px -45px var(--night)}
 }
 @media (max-width: 1100px) {
   .cover::before {background-size: 41px}
@@ -158,7 +159,7 @@ h1 {
   .brand strong img {width: 29px; height: 29px}
   .brand span {display: block; padding: 0; margin-top: 4px; border: 0; font-size: 12px; max-width: 165px}
   header {align-items: flex-start; top: 36px}
-  button {font-size: 13px; gap: 6px; padding: 10px 14px}
+  button {font-size: 13px; gap: 6px; padding: 10px 14px; flex-shrink: 0}
   button svg {width: 16px; height: 16px}
   .intro {top: 129px}
   h1 {font-size: min(13.38vw, 65px); line-height: 1.12}
@@ -171,6 +172,13 @@ h1 {
   .bridge {width: 74%; transform: rotate(90deg)}
   .summary p {font-size: min(7.1vw, 35px)}
   .meta {gap: .65em; min-height: 1.6em}
+  .status {font-size: 13px}
+}
+
+@media (max-width: 359px) {
+  header {gap: 6px}
+  button {padding-inline: 10px}
+  .intro {top: 138px}
 }
 
 /* Tháng sáu, mỗi ô là một ngày. */
@@ -301,6 +309,7 @@ select:focus-visible {outline: 2px solid var(--moon); outline-offset: 6px}
   pointer-events: none;
 }
 .notice {gap: 1.55em; padding-left: 10%; border-left: 1px solid var(--line)}
+.notice p span {white-space: nowrap}
 .pen {width: calc(3.9 * var(--unit)); color: var(--moon)}
 footer {
   border-top: 1px solid var(--line);
@@ -315,6 +324,7 @@ footer svg {position: absolute; left: 50%; transform: translateX(-50%); color: v
 
 @media (max-width: 1100px) {
   .entry {font-size: 13px; gap: .26em}
+  td.upcoming {background: var(--moon)}
   td, th {padding-inline: 1vw}
   .entry i {font-size: 12px; margin-right: 0}
   .notice {gap: .9em; padding-left: 6%}
@@ -328,9 +338,9 @@ footer svg {position: absolute; left: 50%; transform: translateX(-50%); color: v
   .entry i {font-size: inherit}
   .entry::before {content: "Ch."; margin-right: -.16em; order: -1}
   .entry i {order: -2}
-  td.upcoming {background: var(--moon)}
   .edition, .notice p {font-size: 2.64vw}
   .meta {gap: .6em}
+  .record {grid-template-columns: 53% 47%}
   .notice {gap: 1vw}
   .edition {gap: 2vw}
 }
@@ -430,7 +440,7 @@ footer svg {position: absolute; left: 50%; transform: translateX(-50%); color: v
         <div class="next">
           <div class="meta">Kỳ tới <span aria-hidden="true">·</span> Chương 41</div>
           <p>Thứ Năm, <time datetime="2026-06-18">18/6<svg aria-hidden="true" viewBox="0 0 120 68" fill="none" preserveAspectRatio="none">
-            <path d="M97 8C75-1 15 6 6 32S33 68 73 61C127 53 126 11 86 7C57 3 32 12 25 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M97 9C74-1 12 5 5 32S33 68 73 61C127 53 126 11 86 7C54 3 30 9 20 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg></time></p>
         </div>
       </div>
