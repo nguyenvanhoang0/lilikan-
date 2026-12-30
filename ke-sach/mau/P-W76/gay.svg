@@ -1,247 +1,626 @@
 <svg xmlns="http://www.w3.org/2000/svg">
   <symbol id="gay-ky-ao" viewBox="0 0 100 400">
     <title>Gáy sách Kỳ ảo.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#1F2A5A" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
-    <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
+    <path d="M6 8V392M94 8V392" fill="none" stroke="#FAF6EA" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(36 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(50 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(64 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(78 0)" d="M-7 3V0h4v-4h6v4h4v3"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 7h3v2h2.5V7h3v2H16V7h3v5l-2 2 1.5 8h-13L7 14l-2-2zM10.5 20h3v-4a1.5 1.5 0 0 0-3 0z"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M11.2 1 19 3.3l-6.2 2V8h-1.6z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(36 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(50 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(64 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(78 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 7h3v2h2.5V7h3v2H16V7h3v5l-2 2 1.5 8h-13L7 14l-2-2zM10.5 20h3v-4a1.5 1.5 0 0 0-3 0z"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M11.2 1 19 3.3l-6.2 2V8h-1.6z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="81" lengthAdjust="spacingAndGlyphs">Kỳ ảo</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">I</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(36 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(50 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(64 0)" d="M-7 3V0h4v-4h6v4h4v3"/><path transform="translate(78 0)" d="M-7 3V0h4v-4h6v4h4v3"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">I</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(36 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(50 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(64 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+        <path transform="translate(78 0)" d="M-7 3V0h4v-4h6v4h4v3"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-khoa-hoc-vien-tuong" viewBox="0 0 100 400">
     <title>Gáy sách Khoa học viễn tưởng.</title>
-    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#2A9D8F" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(36 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(50 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(64 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(78 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="7.1"/><path d="M19 8q7 .3-1 5.2C14 15.6 1 19.4 1.7 15q.2-1.4 3.4-3.5"/><circle cx="20" cy="4" r="1.9" fill="currentColor" stroke="none"/></g></g>
-    <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="-16" textLength="133" lengthAdjust="spacingAndGlyphs">Khoa học</text><text y="16" textLength="151" lengthAdjust="spacingAndGlyphs">viễn tưởng</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">II</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(36 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(50 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(64 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/><path transform="translate(78 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(36 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(50 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(64 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(78 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="7.1"/><path d="M19 8q7 .3-1 5.2C14 15.6 1 19.4 1.7 15q.2-1.4 3.4-3.5"/><circle cx="20" cy="4" r="1.9" fill="currentColor" stroke="none"/>
+      </g>
+    </g>
+    <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="-17" textLength="133" lengthAdjust="spacingAndGlyphs">Khoa học</text><text y="17" textLength="151" lengthAdjust="spacingAndGlyphs">viễn tưởng</text></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">II</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(36 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(50 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(64 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+        <path transform="translate(78 0)" d="M-6 0a6 3 0 1 0 12 0a6 3 0 1 0-12 0"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-tien-hiep" viewBox="0 0 100 400">
     <title>Gáy sách Tiên hiệp.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#1D5B4F" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
-    <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
+    <path d="M6 8V392M94 8V392" fill="none" stroke="#FAF6EA" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(36 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(50 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(64 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(78 0)" d="M-6 4v-4h6v-4h6"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 21h20M3 21v-4h5v-4h5V9h5V5h4M3 10h6M2 7h2a3.2 3.2 0 1 1 6.3-1H13"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(36 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(50 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(64 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(78 0)" d="M-6 4v-4h6v-4h6"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 21h20M3 21v-4h5v-4h5V9h5V5h4M3 10h6M2 7h2a3.2 3.2 0 1 1 6.3-1H13"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="135" lengthAdjust="spacingAndGlyphs">Tiên hiệp</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">III</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(36 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(50 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(64 0)" d="M-6 4v-4h6v-4h6"/><path transform="translate(78 0)" d="M-6 4v-4h6v-4h6"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">III</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(36 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(50 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(64 0)" d="M-6 4v-4h6v-4h6"/>
+        <path transform="translate(78 0)" d="M-6 4v-4h6v-4h6"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-trinh-tham" viewBox="0 0 100 400">
     <title>Gáy sách Trinh thám.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#F5C636" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
-    <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
+    <path d="M6 8V392M94 8V392" fill="none" stroke="#233D32" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(28 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(39 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(50 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(61 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(72 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(83 0)" d="M-5 0 0-4 5 0 0 4z"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 1.5C18 1.5 21 7 20 12c-.4 3-3 4.7-3 4.7l1 4.8H6l1-4.8S4.4 15 4 12C3 7 6 1.5 12 1.5ZM12 6.3a3 3 0 0 0-1.3 5.7L9 18h6l-1.7-6A3 3 0 0 0 12 6.3Z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(28 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(39 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(50 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(61 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(72 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(83 0)" d="M-5 0 0-4 5 0 0 4z"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 1.5C18 1.5 21 7 20 12c-.4 3-3 4.7-3 4.7l1 4.8H6l1-4.8S4.4 15 4 12C3 7 6 1.5 12 1.5ZM12 6.3a3 3 0 0 0-1.3 5.7L9 18h6l-1.7-6A3 3 0 0 0 12 6.3Z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="162" lengthAdjust="spacingAndGlyphs">Trinh thám</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">IV</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(28 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(39 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(50 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(61 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(72 0)" d="M-5 0 0-4 5 0 0 4z"/><path transform="translate(83 0)" d="M-5 0 0-4 5 0 0 4z"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">IV</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(28 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(39 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(50 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(61 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(72 0)" d="M-5 0 0-4 5 0 0 4z"/>
+        <path transform="translate(83 0)" d="M-5 0 0-4 5 0 0 4z"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-ngon-tinh" viewBox="0 0 100 400">
     <title>Gáy sách Ngôn tình.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#8C1C4A" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
-    <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
+    <path d="M6 8V392M94 8V392" fill="none" stroke="#FAF6EA" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(36 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(50 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(64 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(78 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 21V10a5 5 0 0 1 10 0v11m0-11a5 5 0 0 1 10 0v11M1.5 21h21"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 20v-9a2 2 0 0 1 4 0v9zm10 0v-9a2 2 0 0 1 4 0v9z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(36 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(50 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(64 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(78 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 21V10a5 5 0 0 1 10 0v11m0-11a5 5 0 0 1 10 0v11M1.5 21h21"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 20v-9a2 2 0 0 1 4 0v9zm10 0v-9a2 2 0 0 1 4 0v9z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="142" lengthAdjust="spacingAndGlyphs">Ngôn tình</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">V</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(36 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(50 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(64 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/><path transform="translate(78 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">V</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(36 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(50 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(64 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+        <path transform="translate(78 0)" d="M-5 4v-3a5 5 0 0 1 10 0v3"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-litrpg" viewBox="0 0 100 400">
     <title>Gáy sách LitRPG.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#4BD0A0" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(28 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(39 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(50 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(61 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(72 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(83 0)" d="M-4-3h4v6h4v-6"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9 2h6v6H9zM2 15h7v7H2zm13 0h7v7h-7z"/><path d="M12 8v3m-6.5 4v-4h13v4"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(28 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(39 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(50 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(61 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(72 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(83 0)" d="M-4-3h4v6h4v-6"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9 2h6v6H9zM2 15h7v7H2zm13 0h7v7h-7z"/><path d="M12 8v3m-6.5 4v-4h13v4"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="103" lengthAdjust="spacingAndGlyphs">LitRPG</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">VI</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(28 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(39 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(50 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(61 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(72 0)" d="M-4-3h4v6h4v-6"/><path transform="translate(83 0)" d="M-4-3h4v6h4v-6"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">VI</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(28 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(39 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(50 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(61 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(72 0)" d="M-4-3h4v6h4v-6"/>
+        <path transform="translate(83 0)" d="M-4-3h4v6h4v-6"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-lich-su" viewBox="0 0 100 400">
     <title>Gáy sách Lịch sử.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#7A1E1E" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(36 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(50 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(64 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(78 0)" d="M-7 0q3.5-6 7 0t7 0"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10 1q7 3 8 12h-8zm-2 4v8H2zM1 15q11 2 22-1l-4 5H5Z"/><path d="M2 21q2.5 2 5 0 2.5 2 5 0 2.5 2 5 0 2.5 2 5 0"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(36 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(50 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(64 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(78 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10 1q7 3 8 12h-8zm-2 4v8H2zM1 15q11 2 22-1l-4 5H5Z"/><path d="M2 21q2.5 2 5 0 2.5 2 5 0 2.5 2 5 0 2.5 2 5 0"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="103" lengthAdjust="spacingAndGlyphs">Lịch sử</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">VII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(36 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(50 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(64 0)" d="M-7 0q3.5-6 7 0t7 0"/><path transform="translate(78 0)" d="M-7 0q3.5-6 7 0t7 0"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">VII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(36 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(50 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(64 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+        <path transform="translate(78 0)" d="M-7 0q3.5-6 7 0t7 0"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-dong-nhan" viewBox="0 0 100 400">
     <title>Gáy sách Đồng nhân.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#B9B4F5" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(28 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(39 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(50 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(61 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(72 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(83 0)" d="M-4 2 -1-4h5L1 2z"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6l-4 1 3 14 9-2M9 2l12 2-2.3 14L7 16Z M11.5 7l6 1M11 10.5l4 .7"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(28 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(39 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(50 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(61 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(72 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(83 0)" d="M-4 2 -1-4h5L1 2z"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6l-4 1 3 14 9-2M9 2l12 2-2.3 14L7 16Z M11.5 7l6 1M11 10.5l4 .7"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="156" lengthAdjust="spacingAndGlyphs">Đồng nhân</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">VIII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(28 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(39 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(50 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(61 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(72 0)" d="M-4 2 -1-4h5L1 2z"/><path transform="translate(83 0)" d="M-4 2 -1-4h5L1 2z"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">VIII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(28 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(39 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(50 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(61 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(72 0)" d="M-4 2 -1-4h5L1 2z"/>
+        <path transform="translate(83 0)" d="M-4 2 -1-4h5L1 2z"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-doi-thuong" viewBox="0 0 100 400">
     <title>Gáy sách Đời thường.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#FF8A4C" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(28 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(39 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(50 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(61 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(72 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(83 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="5.4" cy="16.6" r="4"/><circle cx="18.6" cy="16.6" r="4"/><path d="M5.4 16.6 9 9h7l-4.4 7.6ZM11.6 16.6 8 6.5M6.5 6.5H10M18.6 16.6 14.6 4H18l1 2"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(28 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(39 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(50 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(61 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(72 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(83 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="5.4" cy="16.6" r="4"/><circle cx="18.6" cy="16.6" r="4"/><path d="M5.4 16.6 9 9h7l-4.4 7.6ZM11.6 16.6 8 6.5M6.5 6.5H10M18.6 16.6 14.6 4H18l1 2"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="158" lengthAdjust="spacingAndGlyphs">Đời thường</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">IX</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(28 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(39 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(50 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(61 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(72 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/><path transform="translate(83 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">IX</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(28 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(39 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(50 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(61 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(72 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+        <path transform="translate(83 0)" d="M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-dang-tung-ky" viewBox="0 0 100 400">
     <title>Gáy sách Đăng từng kỳ.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#23408E" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 0 2 5-3"/><path transform="translate(28 0)" d="M-5-3 0 2 5-3"/><path transform="translate(39 0)" d="M-5-3 0 2 5-3"/><path transform="translate(50 0)" d="M-5-3 0 2 5-3"/><path transform="translate(61 0)" d="M-5-3 0 2 5-3"/><path transform="translate(72 0)" d="M-5-3 0 2 5-3"/><path transform="translate(83 0)" d="M-5-3 0 2 5-3"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 11q5 1 8 0Q6 7 5 1q6 3 9 9 4-4 7-1l2 1-4 2q-1 3-6 4-4 2-9 6l3-7-6 3 4-4z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 0 2 5-3"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 11q5 1 8 0Q6 7 5 1q6 3 9 9 4-4 7-1l2 1-4 2q-1 3-6 4-4 2-9 6l3-7-6 3 4-4z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="188" lengthAdjust="spacingAndGlyphs">Đăng từng kỳ</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">X</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 0 2 5-3"/><path transform="translate(28 0)" d="M-5-3 0 2 5-3"/><path transform="translate(39 0)" d="M-5-3 0 2 5-3"/><path transform="translate(50 0)" d="M-5-3 0 2 5-3"/><path transform="translate(61 0)" d="M-5-3 0 2 5-3"/><path transform="translate(72 0)" d="M-5-3 0 2 5-3"/><path transform="translate(83 0)" d="M-5-3 0 2 5-3"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">X</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 0 2 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 0 2 5-3"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-nhieu-quyen" viewBox="0 0 100 400">
     <title>Gáy sách Nhiều Quyển.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#F4EAD5" stroke="currentColor" stroke-opacity=".6" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(28 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(39 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(50 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(61 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(72 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(83 0)" d="M-3-4v8l3-3 3 3v-8"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 3h8v19l-4-4-4 4zM13 3h8v15l-4-4-4 4z"/><path d="M2 3h20"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(28 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(39 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(50 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(61 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(72 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(83 0)" d="M-3-4v8l3-3 3 3v-8"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 3h8v19l-4-4-4 4zM13 3h8v15l-4-4-4 4z"/><path d="M2 3h20"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="184" lengthAdjust="spacingAndGlyphs">Nhiều Quyển</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XI</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(28 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(39 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(50 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(61 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(72 0)" d="M-3-4v8l3-3 3 3v-8"/><path transform="translate(83 0)" d="M-3-4v8l3-3 3 3v-8"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XI</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(28 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(39 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(50 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(61 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(72 0)" d="M-3-4v8l3-3 3 3v-8"/>
+        <path transform="translate(83 0)" d="M-3-4v8l3-3 3 3v-8"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-the-gioi" viewBox="0 0 100 400">
     <title>Gáy sách Thế giới.</title>
-    <g color="#FFFFFF" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FFFFFF" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#9C6B30" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(36 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(50 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(64 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(78 0)" d="M-7 3 0-4 7 3H-7"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21Q7 18 2 19V8q6-.5 10 3 4-3.5 10-3v11q-5-1-10 2v-9M6 5l3-3 3 4 3-2 3 1"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(36 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(50 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(64 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(78 0)" d="M-7 3 0-4 7 3H-7"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21Q7 18 2 19V8q6-.5 10 3 4-3.5 10-3v11q-5-1-10 2v-9M6 5l3-3 3 4 3-2 3 1"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="116" lengthAdjust="spacingAndGlyphs">Thế giới</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(36 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(50 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(64 0)" d="M-7 3 0-4 7 3H-7"/><path transform="translate(78 0)" d="M-7 3 0-4 7 3H-7"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(36 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(50 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(64 0)" d="M-7 3 0-4 7 3H-7"/>
+        <path transform="translate(78 0)" d="M-7 3 0-4 7 3H-7"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-nhan-vat" viewBox="0 0 100 400">
     <title>Gáy sách Nhân vật.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#E6A4B4" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(28 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(39 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(50 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(61 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(72 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(83 0)" d="M-5-3 5 3M-5 3 5-3"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="2.6" fill="currentColor" stroke="none"/><path d="M4 2h16M5 2v6m14-6v10M4 8l4 4 4-1 4 3 4-2M6 20l5-5 4 2 1 5"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10.5 11h4l-1 5H9z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 5 3M-5 3 5-3"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="2.6" fill="currentColor" stroke="none"/><path d="M4 2h16M5 2v6m14-6v10M4 8l4 4 4-1 4 3 4-2M6 20l5-5 4 2 1 5"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M10.5 11h4l-1 5H9z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="129" lengthAdjust="spacingAndGlyphs">Nhân vật</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XIII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(28 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(39 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(50 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(61 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(72 0)" d="M-5-3 5 3M-5 3 5-3"/><path transform="translate(83 0)" d="M-5-3 5 3M-5 3 5-3"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XIII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 5 3M-5 3 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 5 3M-5 3 5-3"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-dong-thoi-gian" viewBox="0 0 100 400">
     <title>Gáy sách Dòng thời gian.</title>
-    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#5B7FA6" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(36 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(50 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(64 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(78 0)" d="M-7-2c7-6 7 10 14 4"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M8 2h4c-12 6 13 2 9 9-2 4-15 3-13 6 1 1 10 2 14 5H7C-8 12 17 13 17 10 17 7-2 10 8 2Z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(36 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(50 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(64 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(78 0)" d="M-7-2c7-6 7 10 14 4"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M8 2h4c-12 6 13 2 9 9-2 4-15 3-13 6 1 1 10 2 14 5H7C-8 12 17 13 17 10 17 7-2 10 8 2Z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="195" lengthAdjust="spacingAndGlyphs">Dòng thời gian</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XIV</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(36 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(50 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(64 0)" d="M-7-2c7-6 7 10 14 4"/><path transform="translate(78 0)" d="M-7-2c7-6 7 10 14 4"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XIV</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(36 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(50 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(64 0)" d="M-7-2c7-6 7 10 14 4"/>
+        <path transform="translate(78 0)" d="M-7-2c7-6 7 10 14 4"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-viet-truyen-dai" viewBox="0 0 100 400">
     <title>Gáy sách Viết truyện dài.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#2F6B52" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(28 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(39 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(50 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(61 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(72 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(83 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5zM2 12.5l10 5 10-5M2 17l10 5 10-5"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5zM2 12.5l10 5 10-5M2 17l10 5 10-5"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="196" lengthAdjust="spacingAndGlyphs">Viết truyện dài</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XV</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(28 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(39 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(50 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(61 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(72 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/><path transform="translate(83 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XV</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(28 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(39 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(50 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(61 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(72 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+        <path transform="translate(83 0)" d="M-5-3 0 0 5-3m-10 4 5 3 5-3"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-co-tich" viewBox="0 0 100 400">
     <title>Gáy sách Cổ tích.</title>
-    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#000000" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#D9482B" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 4v-8h12v8"/><path transform="translate(36 0)" d="M-6 4v-8h12v8"/><path transform="translate(50 0)" d="M-6 4v-8h12v8"/><path transform="translate(64 0)" d="M-6 4v-8h12v8"/><path transform="translate(78 0)" d="M-6 4v-8h12v8"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 8 12 1l11 7zM2 15h20v2H2zm2 3.5h7V22H4zm8.5 0H20V22h-7.5z"/><path d="M5 8v7M19 8v7M11 8v3m-1.5.5h3l-.5 2h-2z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(36 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(50 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(64 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(78 0)" d="M-6 4v-8h12v8"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 8 12 1l11 7zM2 15h20v2H2zm2 3.5h7V22H4zm8.5 0H20V22h-7.5z"/><path d="M5 8v7M19 8v7M11 8v3m-1.5.5h3l-.5 2h-2z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="101" lengthAdjust="spacingAndGlyphs">Cổ tích</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XVI</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 4v-8h12v8"/><path transform="translate(36 0)" d="M-6 4v-8h12v8"/><path transform="translate(50 0)" d="M-6 4v-8h12v8"/><path transform="translate(64 0)" d="M-6 4v-8h12v8"/><path transform="translate(78 0)" d="M-6 4v-8h12v8"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XVI</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(36 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(50 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(64 0)" d="M-6 4v-8h12v8"/>
+        <path transform="translate(78 0)" d="M-6 4v-8h12v8"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-truyen-ngan" viewBox="0 0 100 400">
     <title>Gáy sách Truyện ngắn.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#A8BFA3" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(28 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(39 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(50 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(61 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(72 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(83 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 22Q12 13 14 7"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 10Q12 2 21 1q-.5 8-9 9zM9.5 15q-7-2-6-11 7 3 6 11zM8 18q4-8 14-5-4 7-14 5z"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(28 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(39 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(50 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(61 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(72 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(83 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 22Q12 13 14 7"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 10Q12 2 21 1q-.5 8-9 9zM9.5 15q-7-2-6-11 7 3 6 11zM8 18q4-8 14-5-4 7-14 5z"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="182" lengthAdjust="spacingAndGlyphs">Truyện ngắn</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XVII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(28 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(39 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(50 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(61 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(72 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/><path transform="translate(83 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XVII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(28 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(39 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(50 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(61 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(72 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+        <path transform="translate(83 0)" d="M-6 3q1-8 12-6Q3 5-6 3Z"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-dich-truyen" viewBox="0 0 100 400">
     <title>Gáy sách Dịch truyện.</title>
-    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#FAF6EA" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#6A5D7B" stroke="currentColor" stroke-opacity=".33" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#000000" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(36 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(50 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(64 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(78 0)" d="M-6 3h8l4-6h-8Z"/></g></g>
-    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 14q10 3 22-1l-5 6H6zM6 13a5.5 5.5 0 0 1 11 0z"/><path d="M14 20 21 3M2 21.5h8m7 0h5"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(36 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(50 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(64 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(78 0)" d="M-6 3h8l4-6h-8Z"/>
+      </g>
+    </g>
+    <g transform="translate(21 47) scale(2.416667)"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 14q10 3 22-1l-5 6H6zM6 13a5.5 5.5 0 0 1 11 0z"/><path d="M14 20 21 3M2 21.5h8m7 0h5"/>
+      </g>
+    </g>
     <g transform="translate(42 222) rotate(90)" font-size="29" style="display:var(--spine-name,inline)"><text y="0" textLength="169" lengthAdjust="spacingAndGlyphs">Dịch truyện</text></g>
-    <text y="348" x="50" font-size="17" letter-spacing="1.5">XVIII</text>
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(22 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(36 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(50 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(64 0)" d="M-6 3h8l4-6h-8Z"/><path transform="translate(78 0)" d="M-6 3h8l4-6h-8Z"/></g></g>
+    <text style="display:var(--spine-name,inline)" y="348" x="50" font-size="17" letter-spacing="1.5">XVIII</text>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(22 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(36 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(50 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(64 0)" d="M-6 3h8l4-6h-8Z"/>
+        <path transform="translate(78 0)" d="M-6 3h8l4-6h-8Z"/>
+      </g>
+    </g>
     </g>
   </symbol>
   <symbol id="gay-trang" viewBox="0 0 100 400">
     <title>Cuốn trắng chưa có tên.</title>
-    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="Book, Georgia, 'Times New Roman', serif" font-weight="630">
+    <g color="#233D32" fill="currentColor" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="630">
     <rect x="1" y="1" width="98" height="398" rx="6" fill="#FFFFFF" stroke="currentColor" stroke-opacity=".6" stroke-width="1.8"/>
     <path d="M6 8V392M94 8V392" fill="none" stroke="#233D32" stroke-width="5" stroke-opacity=".17"/>
     <path d="M10 7V393M90 7V393" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.8"/>
-    <g transform="translate(0 25)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-3 0H3"/><path transform="translate(28 0)" d="M-3 0H3"/><path transform="translate(39 0)" d="M-3 0H3"/><path transform="translate(50 0)" d="M-3 0H3"/><path transform="translate(61 0)" d="M-3 0H3"/><path transform="translate(72 0)" d="M-3 0H3"/><path transform="translate(83 0)" d="M-3 0H3"/></g></g>
-
-    <g transform="translate(0 375) scale(1 -1)"><g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/><path transform="translate(17 0)" d="M-3 0H3"/><path transform="translate(28 0)" d="M-3 0H3"/><path transform="translate(39 0)" d="M-3 0H3"/><path transform="translate(50 0)" d="M-3 0H3"/><path transform="translate(61 0)" d="M-3 0H3"/><path transform="translate(72 0)" d="M-3 0H3"/><path transform="translate(83 0)" d="M-3 0H3"/></g></g>
+    <g transform="translate(0 25)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-3 0H3"/>
+        <path transform="translate(28 0)" d="M-3 0H3"/>
+        <path transform="translate(39 0)" d="M-3 0H3"/>
+        <path transform="translate(50 0)" d="M-3 0H3"/>
+        <path transform="translate(61 0)" d="M-3 0H3"/>
+        <path transform="translate(72 0)" d="M-3 0H3"/>
+        <path transform="translate(83 0)" d="M-3 0H3"/>
+      </g>
+    </g>
+    <g transform="translate(0 375) scale(1 -1)">
+      <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3-8H97M3 8H97"/>
+        <path transform="translate(17 0)" d="M-3 0H3"/>
+        <path transform="translate(28 0)" d="M-3 0H3"/>
+        <path transform="translate(39 0)" d="M-3 0H3"/>
+        <path transform="translate(50 0)" d="M-3 0H3"/>
+        <path transform="translate(61 0)" d="M-3 0H3"/>
+        <path transform="translate(72 0)" d="M-3 0H3"/>
+        <path transform="translate(83 0)" d="M-3 0H3"/>
+      </g>
+    </g>
     </g>
   </symbol>
 </svg>
