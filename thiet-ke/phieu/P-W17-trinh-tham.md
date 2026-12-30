@@ -19,7 +19,7 @@ Trang chủ là **bộ hồ sơ vụ án**. Người xem đọc lời khai, th�
 ## Bố cục
 
 - Lưới hồ sơ chặt: số trang, số bút lục ở lề, cột ghi chú hẹp bên phải; chữ máy đánh cho tiêu đề và nhãn.
-- Lời hứa là dòng «Kết luận» đặt ngay đầu hồ sơ. Gần như chỉ có đen, trắng và một vệt vàng.
+- Câu giới thiệu là dòng «Kết luận» đặt ngay đầu hồ sơ. Gần như chỉ có đen, trắng và một vệt vàng.
 - Trên điện thoại: ghi chú thu vào ngay dưới câu nó nói tới.
 
 ## Hình

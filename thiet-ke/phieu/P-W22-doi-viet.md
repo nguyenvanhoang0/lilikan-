@@ -19,7 +19,7 @@ Người viết truyện dài không đi thẳng từ ý tưởng tới trang cu
 ## Vài câu để bắt đầu nghĩ
 
 - Người mở trang đang ở đâu trong đời viết của họ? Trang có nên khác đi với người mới và người bỏ dở không?
-- «Mở Lilikan là có thể viết ngay» nghĩa là gì với một người đã nghỉ ba tháng?
+- «Một không gian sáng tác biết ghi nhớ» nghĩa là gì với một người đã nghỉ ba tháng?
 - Có thể cho người xem cảm thấy mạch viết đứt rồi nối lại, thay vì đọc về nó không?
 
 Không phải trả lời hết. Có câu hỏi hay hơn thì dùng câu của mình.

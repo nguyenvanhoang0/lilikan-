@@ -39,10 +39,11 @@ Kệ sách, trang viết phóng to, một buổi tối ngồi viết; bản đ�
 
 | Phần | Luật |
 |---|---|
-| Ý, bố cục, giọng kể | Tự chọn. Mục 4 của README (các nếp phải tránh) vẫn áp |
+| Ý, bố cục | Tự chọn. Mục 4 của README (các nếp phải tránh) vẫn áp |
+| Giọng kể | Tự chọn cách kể, theo [giong-ke.md](giong-ke.md): có cảm xúc trước, tính năng sau |
 | Màu | Tự chọn, nhiều nhất sáu màu. Đo tương phản, ghi số vào `ghi-chu.md` |
 | Phông | Đoạn truyện dùng Source Serif 4, chữ thường dùng Be Vietnam Pro. Tiêu đề: một phông có sẵn trong `tai-nguyen/phong/`, hoặc phông khác theo SIL OFL có đủ dấu tiếng Việt, kèm tệp giấy phép, nhúng thẳng vào trang |
-| Hình | Tự vẽ hoặc tự tạo, ghi cách làm. Dùng được ảnh trong `tai-nguyen/anh/` khi thư mục đó có trên `main`, xuất lại đúng cỡ |
+| Hình | Tự vẽ hoặc tự tạo, ghi cách làm. Dùng được mọi ảnh trong `tai-nguyen/anh/`, gồm 36 ảnh sơ đồ của app ở `anh/giao-dien/`; xuất lại đúng cỡ, theo dòng «Trên app» |
 | Truyện mẫu | Chọn một truyện trong `tai-nguyen/truyen/`, hoặc tự viết đoạn mới tới 200 chữ cho hợp ý |
 | Phần phải có | Đủ bảy phần ở mục 3 của README. Thứ tự, cách gộp, tên gọi tùy ý |
 | Tệp nộp | Như mục 6 của README, ở `mau/<mã>/`. `ghi-chu.md` được tới 600 chữ |
@@ -66,8 +67,10 @@ Mục 3, 5, 6, 7 của README áp đủ, trừ các dòng về màu và phông t
 Bạn nhận phiếu ý tưởng P-W22 của trang web Lilikan, ứng dụng viết truyện dài trên Windows.
 Mọi thứ ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Lấy main mới nhất. Không có quyền đẩy thì dừng, báo lại.
 Tìm PR đang mở có mã P-W22 ở kho đó; có rồi thì dừng, báo lại. Chưa có thì mở PR nháp ngay.
-Đọc thiet-ke/y-tuong.md, thiet-ke/README.md, phiếu thiet-ke/phieu/P-W22-*.md, rồi thiet-ke/tai-lieu/README.md và các tài liệu nó chỉ, thiet-ke/tai-nguyen/tinh-nang.md. Đọc thật, không lướt tiêu đề.
+Đọc thiet-ke/y-tuong.md, thiet-ke/README.md, thiet-ke/giong-ke.md, phiếu thiet-ke/phieu/P-W22-*.md, rồi thiet-ke/tai-lieu/README.md và các tài liệu nó chỉ, thiet-ke/tai-nguyen/tinh-nang.md. Đọc thật, không lướt tiêu đề.
 Ghi vào PR: năm đến tám điều rút ra kèm nguồn; ba ý tưởng khác hẳn nhau; «Ý đã chọn» và lý do. Tự chọn, không chờ duyệt.
+Viết chữ có cảm xúc: bắt đầu từ một khoảnh khắc của người viết rồi mới tới Lilikan làm gì. Đừng liệt kê tính năng.
+Ảnh sơ đồ của app (quan hệ, gia phả, Timeline) ở thiet-ke/tai-nguyen/anh/giao-dien/, dùng theo README ở đó.
 Không xem mẫu của phiếu khác. Chỉ đọc dòng «Ý đã chọn» ở PR của các phiếu P-W22 đến P-W27 để tránh trùng.
 Dựng xong phải mở bằng trình duyệt thật, chụp 1.440 và 390 px, tự nhìn lại như người lạ và sửa ít nhất một lượt rồi mới nộp.
 Kết thúc bằng: liên kết PR, ý đã chọn trong một câu, ô Nghiệm thu nào chưa đạt, câu hỏi cho TL nếu có.
@@ -77,8 +80,8 @@ Kết thúc bằng: liên kết PR, ý đã chọn trong một câu, ô Nghiệm
 
 ```text
 Bạn duyệt PR của phiếu ý tưởng P-W22 ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Bạn không phải phiên đã làm PR này.
-Đọc thiet-ke/y-tuong.md, thiet-ke/README.md mục 3 đến 7, phiếu thiet-ke/phieu/P-W22-*.md, tai-nguyen/tinh-nang.md, và đúng các mục tài liệu mà bảng Căn cứ dẫn tới.
-Mở index.html bằng trình duyệt thật, ngoại tuyến, ở 360, 390, 768, 1.440, 1.920 px; thử bàn phím, giảm chuyển động, tắt JavaScript. Kiểm nghiệm thu chung và mục 5 của y-tuong.md. Đối chiếu bảng Căn cứ với tài liệu: dẫn sai nguồn là lỗi Chặn.
+Đọc thiet-ke/y-tuong.md, thiet-ke/README.md mục 3 đến 7, thiet-ke/giong-ke.md, phiếu thiet-ke/phieu/P-W22-*.md, tai-nguyen/tinh-nang.md, và đúng các mục tài liệu mà bảng Căn cứ dẫn tới.
+Mở index.html bằng trình duyệt thật, ngoại tuyến, ở 360, 390, 768, 1.440, 1.920 px; thử bàn phím, giảm chuyển động, tắt JavaScript. Kiểm nghiệm thu chung và mục 5 của y-tuong.md. Đối chiếu bảng Căn cứ với tài liệu: dẫn sai nguồn là lỗi Chặn. Đọc thành tiếng mọi câu: câu chỉ nêu tính năng thì ghi vào Nên sửa kèm lý do.
 Không sửa mã, không gộp. Đăng một Review: dòng đầu «Đạt» hoặc «Cần sửa» kèm commit đủ 40 ký tự, rồi mục Chặn, Nên sửa, mỗi mục có cách tái hiện.
 Ý hay hay dở, đẹp hay xấu để chủ dự án chọn.
 ```

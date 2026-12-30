@@ -19,7 +19,7 @@ Trang chủ có **hai bên**: bên trái là An, bên phải là Duy, cùng mộ
 ## Bố cục
 
 - Hai cột hai giọng kể, mỗi cột một sắc nền; dòng của hai người so le, trả lời nhau.
-- Lời hứa vắt ngang hai cột, nửa đầu bên An, nửa sau bên Duy. Dùng bản nghiêng của Cormorant Infant cho lời Duy.
+- Câu giới thiệu vắt ngang hai cột, nửa đầu bên An, nửa sau bên Duy. Dùng bản nghiêng của Cormorant Infant cho lời Duy.
 - Trên điện thoại: hai giọng xen kẽ, phân biệt bằng lề trái, lề phải và tên người, không chỉ bằng màu.
 
 ## Hình

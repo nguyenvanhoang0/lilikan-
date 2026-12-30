@@ -6,7 +6,7 @@
 
 ## Cửa vào
 
-Đây là câu định hướng của Lilikan. App nhớ giúp chỗ đang viết, ý vừa ghi, những phiên đã viết, để tác giả dành trí nhớ cho câu chuyện. Trang web có thể cho người xem thấy điều đó ngay trong lúc họ cuộn trang.
+Đây là câu giới thiệu của Lilikan (chủ dự án chốt 30/12), đứng đầu mọi mẫu trang chủ; phiếu này lấy chính nó làm ý. App nhớ giúp chỗ đang viết, ý vừa ghi, những phiên đã viết, để tác giả dành trí nhớ cho câu chuyện. Trang web có thể cho người xem thấy điều đó ngay trong lúc họ cuộn trang.
 
 ## Đọc
 

@@ -80,7 +80,7 @@ def main():
         swatch = "".join(f'<i style="background:{v[k]}"></i>' for k in KEYS)
         cards.append(
             f'<article style="background:{v["nen"]};color:{v["chu"]}"><small style="color:{v["chu-phu"]}">{ticket} · {name}</small>'
-            f'<h2 style="font-family:\'{family}\';font-weight:{weight}">Mở Lilikan là có thể viết ngay.</h2>'
+            f'<h2 style="font-family:\'{family}\';font-weight:{weight}">Một không gian sáng tác biết ghi nhớ.</h2>'
             f'<b style="background:{v["nhan"]};color:{v["chu-tren-nhan"]}">Sắp có bản thử</b>'
             f'<em style="color:{v["nhan-hai"]}">{family}</em><p>{swatch}</p></article>')
     page = (

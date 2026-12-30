@@ -19,7 +19,7 @@ Trang chủ là **tấm bản đồ** của một thế giới. Người xem đi
 ## Bố cục
 
 - Một con đường vẽ liền chạy suốt trang, uốn trái phải; nội dung nằm hai bên đường theo khúc cua, không xếp thành từng dải ngang.
-- Lời hứa nằm ở góc trên của bản đồ như tên bản đồ, có khung chú giải; nút tải là một mục trong chú giải.
+- Câu giới thiệu nằm ở góc trên của bản đồ như tên bản đồ, có khung chú giải; nút tải là một mục trong chú giải.
 - Trên điện thoại: đường chạy sát mép trái, mỗi nơi là một điểm dừng.
 
 ## Hình
