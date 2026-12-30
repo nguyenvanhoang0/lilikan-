@@ -1,0 +1,73 @@
+---
+import "../styles/mau-sac.css";
+import "../styles/site.css";
+import { pages } from "./navigation";
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title === "Lilikan" ? title : title+" · Lilikan"}</title>
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        try {
+          const saved = localStorage.getItem("theme");
+          if (["sang", "giay_am", "nga", "dong_co", "dark"].includes(saved))
+            root.dataset.chuDe = saved;
+        } catch {}
+        document.addEventListener("DOMContentLoaded", () => {
+          const select = document.querySelector("header select");
+          select.value = root.dataset.chuDe || "";
+          select.hidden = false;
+          select.onchange = () => {
+            if (select.value) root.dataset.chuDe = select.value;
+            else delete root.dataset.chuDe;
+            try {
+              localStorage.setItem("theme", select.value);
+            } catch {}
+          };
+        });
+      })();
+    </script>
+    <link rel="stylesheet" href="/phong.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Nhảy tới nội dung
+    </a>
+    <header>
+      <a href="/" class="brand">
+        <img class="light" src="/logo-sang.svg" width="36" height="36" alt="" />
+        <img class="dark" src="/logo-toi.svg" width="36" height="36" alt="" />
+        Lilikan
+      </a>
+      <nav>
+        {pages.map(({ slug, title: label }) => (
+          <a
+            href={"/" + slug + "/"}
+            aria-current={title === label ? "page" : undefined}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
+      <select hidden aria-label="Chủ đề">
+        <option value="">Theo máy</option>
+        <option value="sang">Sáng</option>
+        <option value="giay_am">Giấy ấm</option>
+        <option value="nga">Ngà</option>
+        <option value="dong_co">Đồng cỏ</option>
+        <option value="dark">Tối</option>
+      </select>
+    </header>
+    <main id="main" tabindex="-1">
+      <h1>{title}</h1>
+      <slot />
+    </main>
+    <footer>Lilikan</footer>
+  </body>
+</html>

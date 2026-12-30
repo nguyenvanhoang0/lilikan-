@@ -1,0 +1,130 @@
+html {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font:
+    100%/1.6 "Be Vietnam Pro",
+    sans-serif;
+}
+body {
+  margin: auto;
+  width: min(90%, 70rem);
+  display: grid;
+  min-height: 100svh;
+  grid-template-rows: auto 1fr auto;
+}
+header,
+nav,
+a,
+footer {
+  display: flex;
+  align-items: center;
+}
+header,
+nav {
+  gap: clamp(1rem, 4vw, 3rem);
+}
+header,
+footer {
+  padding-block: 1.25rem;
+}
+header {
+  border-bottom: 1px solid var(--color-line);
+}
+footer {
+  border-top: 1px solid var(--color-line);
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+a {
+  min-height: 44px;
+  min-width: 44px;
+  color: inherit;
+  text-underline-offset: 0.45em;
+}
+header a:not(:hover, [aria-current]) {
+  text-decoration: none;
+}
+a:hover,
+[aria-current] {
+  color: var(--color-accent);
+}
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.brand {
+  margin-right: auto;
+  font:
+    650 1.65rem "Source Serif 4",
+    serif;
+  gap: 0.5rem;
+}
+.dark,
+[data-chu-de="dark"] .light {
+  display: none;
+}
+[data-chu-de="dark"] .dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-chu-de]) .light {
+    display: none;
+  }
+  html:not([data-chu-de]) .dark {
+    display: block;
+  }
+}
+select {
+  min-height: 44px;
+  padding-inline: 0.9rem;
+  background: var(--color-paper);
+  color: inherit;
+  font: inherit;
+  border: 1px solid var(--color-control-line);
+  border-radius: 2rem;
+}
+.skip {
+  position: absolute;
+  top: 0;
+  transform: translateY(-120%);
+  background: var(--color-paper);
+  padding: 0.5rem;
+}
+.skip:focus {
+  transform: none;
+}
+main {
+  text-align: center;
+  align-self: center;
+  padding-block: 4rem;
+}
+h1 {
+  margin: 0;
+  font:
+    550 clamp(3rem, 10vw, 8rem)/1.25 "Source Serif 4",
+    serif;
+  letter-spacing: -0.045em;
+}
+.specimen {
+  font-size: 1.5rem;
+  word-spacing: 0.5em;
+  color: var(--color-warm);
+}
+.specimen::before {
+  content: "";
+  display: block;
+  margin: 2rem auto;
+  width: 4rem;
+  border-top: 1px solid;
+}
+@media (max-width: 44rem) {
+  header {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  nav {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+  }
+}

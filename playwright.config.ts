@@ -1,0 +1,22 @@
+import { defineConfig } from "@playwright/test";
+const baseURL = "http://127.0.0.1:4173";
+export default defineConfig({
+  testDir: "tests",
+  use: { baseURL },
+  webServer: {
+    command: "cd dist && python3 ../scripts/serve.py",
+    url: baseURL,
+    stderr: "ignore",
+  },
+  projects: [
+    {
+      name: "chromium",
+      use: {
+        browserName: "chromium",
+        launchOptions: { executablePath: process.env.CHROMIUM_PATH },
+      },
+    },
+    { name: "firefox", use: { browserName: "firefox" } },
+    { name: "webkit", use: { browserName: "webkit" } },
+  ],
+});
