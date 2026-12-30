@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" lang="vi" xml:lang="vi"
+  aria-labelledby="quan-he-title" aria-describedby="quan-he-desc"
+  viewBox="0 0 800 410" width="800" height="410"
+  font-family="Be Vietnam Pro, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="quan-he-title">Mạng quan hệ · Đang làm</title>
+<desc id="quan-he-desc">Duy và Minh cùng yêu An ở hẻm 27. Mũi tên đứt từ Duy là yêu thầm, mũi tên liền từ Minh là tình yêu đã nói ra.</desc>
+<g id="quan-he-header" aria-hidden="true">
+<rect x="0" y="0" width="800" height="410" rx="0" fill="var(--nen,#f0eee3)" stroke="none" stroke-width="1.6"/>
+<text x="28" y="33" text-anchor="start" font-size="19" font-weight="600" fill="var(--chu,#183d36)">Mạng quan hệ</text>
+<text x="772" y="33" text-anchor="end" font-size="15" font-weight="600" fill="var(--nhan-hai,#a13d21)">Đang làm</text>
+<path d="M28 50H772" stroke="var(--chu-phu,#4a625b)" stroke-width="1" fill="none"/>
+</g>
+<g id="quan-he-silent-love" aria-hidden="true">
+<path d="M166 197H323" stroke="var(--nhan,#12665f)" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+<g transform="translate(323 197) scale(1) rotate(0)"><path d="M-10 -5L0 0L-10 5Z" stroke="var(--nhan,#12665f)" stroke-width="1" fill="var(--nhan,#12665f)"/>
+</g>
+<text x="244" y="178" text-anchor="middle" font-size="17" font-weight="600" fill="var(--nhan,#12665f)">Yêu thầm</text>
+</g>
+<g id="quan-he-spoken-love" aria-hidden="true">
+<path d="M634 197H477" stroke="var(--nhan-hai,#a13d21)" stroke-width="3" fill="none"/>
+<g transform="translate(477 197) scale(1) rotate(180)"><path d="M-10 -5L0 0L-10 5Z" stroke="var(--nhan-hai,#a13d21)" stroke-width="1" fill="var(--nhan-hai,#a13d21)"/>
+</g>
+<text x="556" y="178" text-anchor="middle" font-size="17" font-weight="600" fill="var(--nhan-hai,#a13d21)">Đã nói lời yêu</text>
+</g>
+<g id="quan-he-an" aria-hidden="true">
+<g transform="translate(400 197) scale(1.36) rotate(0)"><circle cx="0" cy="0" r="49" stroke="var(--chu,#183d36)" stroke-width="1.8" fill="var(--giay,#fffcf3)"/>
+<circle cx="0" cy="0" r="43" stroke="var(--chu,#183d36)" stroke-width="0.8" fill="none"/>
+<g transform="translate(0 0) scale(1) rotate(0)"><path d="M0 -14Q-11 -22 -27 -19V17Q-12 14 0 22Q12 14 27 17V-19Q11 -22 0 -14V21M-32 -14V22Q-12 18 0 25Q17 18 32 22V-14M-21 -10L-7 -7M-21 -3L-7 0M-21 4L-7 7M7 6L17 4" stroke="var(--chu,#183d36)" stroke-width="2" fill="none"/>
+<path d="M9 -2Q13 -29 31 -33Q26 -19 9 -2Z" stroke="var(--chu,#183d36)" stroke-width="1" fill="var(--chu,#183d36)"/>
+<path d="M6 4L18 -17" stroke="var(--chu,#183d36)" stroke-width="1.4" fill="none"/>
+</g>
+</g>
+<text x="400" y="303" text-anchor="middle" font-size="28" font-weight="600" fill="var(--chu,#183d36)">An</text>
+<text x="400" y="104" text-anchor="middle" font-size="16" font-weight="400" fill="var(--chu-phu,#4a625b)">Dịch sách</text>
+</g>
+<g id="quan-he-duy" aria-hidden="true">
+<g transform="translate(105 197) scale(1.08) rotate(0)"><circle cx="0" cy="0" r="49" stroke="var(--nhan,#12665f)" stroke-width="1.8" fill="var(--giay,#fffcf3)"/>
+<circle cx="0" cy="0" r="43" stroke="var(--nhan,#12665f)" stroke-width="0.8" fill="none"/>
+<g transform="translate(0 0) scale(1) rotate(25)"><path d="M-4 -20Q-18 -19 -14 -7Q-9 -8 -10 0Q-23 2 -18 16Q-15 26 0 26Q16 26 18 15Q22 3 10 0Q8 -8 14 -7Q17 -19 4 -20" stroke="var(--nhan,#12665f)" stroke-width="2" fill="none"/>
+<path d="M-1 -31V-6H2V-31Q6 -35 0 -37Q-6 -35 -1 -31M-4 16L0 26L4 16Z" stroke="var(--nhan,#12665f)" stroke-width="1" fill="var(--nhan,#12665f)"/>
+<path d="M-5 -31H4M-4 -27H5M-4 9H4M-1 -9V16M1 -9V16M-8 13Q-5 13 -6 6L-5 4M8 13Q5 13 6 6L5 4M-23 -22V25M-26 18V-24L-23 -27" stroke="var(--nhan,#12665f)" stroke-width="1.5" fill="none"/>
+</g>
+</g>
+<text x="105" y="293" text-anchor="middle" font-size="24" font-weight="600" fill="var(--chu,#183d36)">Duy</text>
+<text x="105" y="118" text-anchor="middle" font-size="16" font-weight="400" fill="var(--chu-phu,#4a625b)">Sửa đàn</text>
+</g>
+<g id="quan-he-minh" aria-hidden="true">
+<g transform="translate(695 197) scale(1.08) rotate(0)"><circle cx="0" cy="0" r="49" stroke="var(--nhan-hai,#a13d21)" stroke-width="1.8" fill="var(--giay,#fffcf3)"/>
+<circle cx="0" cy="0" r="43" stroke="var(--nhan-hai,#a13d21)" stroke-width="0.8" fill="none"/>
+<g transform="translate(0 0) scale(1) rotate(0)"><path d="M-28 -14L0 5L28 -14V21H-28ZM-28 -14H28M-26 19L-8 0M26 19L8 0" stroke="var(--nhan-hai,#a13d21)" stroke-width="2" fill="none"/>
+<path d="M0 11C-12 3 -5 -3 0 2C5 -3 12 3 0 11Z" stroke="var(--nhan-hai,#a13d21)" stroke-width="1" fill="var(--nhan-hai,#a13d21)"/>
+<path d="M-13 -21L-18 -28M0 -23V-33M13 -21L18 -28" stroke="var(--nhan-hai,#a13d21)" stroke-width="2" fill="none"/>
+</g>
+</g>
+<text x="695" y="293" text-anchor="middle" font-size="24" font-weight="600" fill="var(--chu,#183d36)">Minh</text>
+<text x="695" y="118" text-anchor="middle" font-size="16" font-weight="400" fill="var(--chu-phu,#4a625b)">Hàng xóm</text>
+</g>
+<g id="quan-he-caption" aria-hidden="true">
+<path d="M28 351H772" stroke="var(--chu-phu,#4a625b)" stroke-width="1" fill="none"/>
+<g transform="translate(34 380) scale(0.82) rotate(0)"><path d="M0 -10 Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10Z" stroke="var(--nhan-hai,#a13d21)" stroke-width="0.6" fill="var(--nhan-hai,#a13d21)"/>
+</g>
+<text x="51" y="386" text-anchor="start" font-size="18" font-weight="600" fill="var(--chu,#183d36)">Duy và Minh cùng yêu An. Chỉ Minh nói ra.</text>
+</g>
+<style>
+@media (prefers-color-scheme:dark){svg:root{--nen:#142e2a;--giay:#1e3e37;--chu:#fff5da;--chu-phu:#bdd2c6;--nhan:#9fdbc0;--nhan-hai:#ffac80}}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAW0AA4AAAAAC1QAAAViAAEAgwAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmAAgRARCAqLcIolATYCJANACyIABCAFhBYHIBtyCaOibjBKKiR/kWAbotYPrSigaCK5RnIDToR6tlcaYp3Tm2QNA3+42HwnOyaW8RDtR3uz+09M0nnUdMmMLNYJERKNkEkJKiGZdNU4P+Tpv0HuMjVDuKTKWieZs8JDOugD4F138CyiypbuynpQa5MxE/BubeOQrW3PgzTP8Tf/Tt8DSiAssALbFofU9v33oNa2+v3UBkgCerYxLirGxJj974cuxAUAy+TJCEANQLYdj67jyYioWuhmE9T6+EUU1g57X1WgG1AUoUPo0iMEOk0rFra73+KEWA1kAohpgVL42pJv35oyDnJBofObchEbRFHuzwuc0LXEdVR6o3PF/vX4Qnhg3rf64f0HzdfirF+kDJYPmBeNIt0yLEJQVaQ7/3FSqgid5lmJHGS9howz2Qxv/c7kWjNorOhNIeb3fOatvJCH80gezL25K7eBnBBmjLQSakFMkalP3C+c7z8GSqE8fhn/2wujpagqVYUQ1x56erq3J/qb+diV1f7xpfEmtX+9G5Hm9DlXgkz25EBGX5WoC3d53aRNmSFtktuW4bfzkWolzxxjeaM4/MtCIXE/6nO/9RDqpw2xCaQX+qA2YJ5v+2SIzBDje0wApPgsvkool6FnJlm6ROYwshNwDfuYcTnUVz+4S5sFSHU33RSoN2Up2HDaI9RsXSKTPvhUsfeq5vtu37MJEqR6KagoyYWRsCxmmWnxAcLOu/GiI+pgT5N77Kn5d51Oth8wkEk/1zu3qC9+OO2D8k6fm1gItcMbsQfIlev1XJuuC/uR04yhM1v68Nm3WO8Zrllssy2g2B7ni1i7Sr3K1IMbpZJ+huHg4AFAG0Mm2RQiX6dZbgYhzuhXXNFkGqEPAqj/H9nk4jWkkbkn53BerL5FazIExhK81YcG98yEHpj86iUnipZa5Yba4by1gXrGznHa/kkc1BRQlpJdh6Kd3endzuhDuy3FFOfDdG1FMk3noNhu1ywxghrxkATiZUaG4dVGgkQ8fxCMkyVwXQ4d+aumEZEHroSyOTLzrIsxziRjxjbF/cqSHmP79npmo6NCuWIqBGHDdQKmamLLPRS1gG6nwibc3AAbTF2hhJ4JrM/NHsS6eRJ0w+7/blJrqi0UlA1RG07ZimnOV6dtLeqmKA6ObZyjj695cmNUR/e38QsWzkMYnkVcBIG4eWaMCwzltp/CJbAg/e6mo0fjnuHajvpqn9rV3c5obeq6OfkiWgN8endr5Lzcc3U6SW0IC0icyR2cEmzu5nUqkcHknMYKdKtiRbakqRyVGZ3C1JjQ628b+x5xTW7TzeUF3RxKri2YUeB1c7dz2lmRLfeQVLmbGlmmkTVSZLnnw0FMXENb6Qt7B/TASCgexbnSooVeIXWmrfRUrbXfbVcJxWdbuyAI7pZtZcTt/Lx1MWKqJcUrWmvrmlw1gJ6JORs3uPz5iueDF+LOxxSv+GzZs5UAAuHex/7Dpe4U7m9sX/0A7z4/eQR4fzk9WPpYVdVcoFWRDPktgATuAgrKRYQZd+rvOyivXNrTaq/Z2C3CbS3Th/q3tJg5CqSbi19Dwaxh6j9qOKVPCPTTiQAhuajNZRGi6cBDwC1h2i1L0euFpdrxwdJYC7G02K/tZVottYXFeBPMNMmwQUOmUKAQKCQF56GwP2QmT3Mb1m+KcWRjKUgmGV+0jOjXq+Nsk6mmGDLeJJMpKHWfNcUEk2nhcIOGobOnCsH0Gm8sXEg/Sv0cnKYWIdz60Nybzx71q8SuX8teY8gmIWGIuL6bTpt2bWx02qer0zD6+IfDhW7VJJNpfD5VYT2kiK9kgPxCNL4wDRtnSmgavHXUMDTUu1SE0V0+QAE=) format("woff2");unicode-range:U+20,U+44,U+48,U+53,U+61,U+63,U+67,U+68,U+6D,U+6E,U+73,U+78,U+E0,U+E1,U+F3}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAANkAA4AAAAABmQAAAMRAAEAgwAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmAATBEICoMMgmcBNgIkAxQLDAAEIAWEFgcgGz4FURQQIPlxGDteliUJKkEjSK/6oSNxYdyMUMl5KPZrb/cE06g6HU9mXayTCmSGRKUUQqWTzNI1Mv/Kpu5JfG+GMxK+GF6acQeASTriCrkyQR/AOpMqBX8/dap+wBILZ6tHZC3KhcbUgEzLhXIliXbxW8e01rdHK1Bv4d8zpSw97JKZ+FbeISZqrEbFEQg0A0JKIQQa9QiCVtbq20GgDEUBCDQaE41FpnO6OGcM4AMR+8u5H8u45FV2A9u5ECdSY9kIDNDDUh6PCt4Y6Kuxf/6nXAshArIzvzCAh0QJ3dgC3ThmgUb1UhqIjr6HoFozXVcWX//es969IMILAd/XBiqgEXW4BO4AKANSSfIfbHfgOAQQ8eyZoWjkHELNnb70pRBG1AEAgjkY4e0XJ51za4EI7Pt49uQEhk9P6dlXaOQ1NfcShl/0cylO+xOXRiOXvL2fQ27j2ZvbgEcePF+Cw81vsj2gf/YMsSnW8CE1d3wu2RxC1HkWxiyM8PqLnThhfk9iXmOgOC3tFrKga/NTy4IvXuYtztXPiWhRX/11Bt3Ou3ypLCikOaMyO7Q7OSW0K+MZGVXZeEpyaPeVMGP3D/P1C/P3S/PzTau2u9FuSZ97Kv38KwICKvz946HoJdj68OwswKnS24O08Up99f+jMj6NBTSvpQQWypoGxF1SejB9Kil5xbchJqQlKia/PT/xX4rDKV3P6/M5ABAAAsbIjdEj2jn/r8CZ/ROApz9HzwH47XX7KL8IzC12Nh2oShD8CidvAPgcQIiwEn/2G9GtJpt0+I5AxSI2CHaozgG2KDfgHigdejyjU6tHumTZV7psJoboirVovG3VRFwrY2QyxEJNSYVBpEqWKgXRTkWOKE2XdVKTYxiI6RHNLIzz1hpyUgyihA1DxcjCioimwmCYWOVKkkRJjeA2EomkjPSS1CWnnpxl5DZqSbzNFZ88plfQSl7yz3TELFIkSpYsVZ5GTRpVyCvvSyjovn8bRzoxC+vQyIC8bpP9AgXxBzWNVNQMmGnb8fJkS5Qmpp3LFnzFrVQAAA==) format("woff2");unicode-range:U+20,U+111,U+1ECB,U+1EED}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+20,U+2E,U+41,U+43,U+44,U+4D,U+59,U+61,U+63,U+67,U+68,U+69,U+6C,U+6D,U+6E,U+71,U+72,U+74,U+75,U+76,U+79,U+E0,U+E3,U+EA,U+F3,U+F9,U+1EA1,U+1EA7,U+1EC7}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAARYAA4AAAAACBAAAAQGAAEAgwAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmAAZBEICoYkhUQBNgIkAyALEgAEIAWEAAcgG6kGKC4GnLI5BWGiKfSykLerJoV47k+4F8HTfrR5u3tikkS7iEcslCNkPHEVyZRKpkS6eb7/w3vaK6ZkZJqOdgaAR3U76/cOOWQ3E0JS8ffF+f8/l9Mr6kUT5BZTIv+GNZfVWXvi1gDzMe3Omgvz7vk9jwLNaG7HYzaV6uQyKZZAMyAJoVYINBqGIe3YOnsDqwJVgBI+QR55OOfDiKwUEFZlIVTSPbI/MJFennTgOC8egGaYAsW4xoX+5/EH4AzGR9/ln7dB+RFsCEid5K8Yx4yEjG4Ugf+gugDacaNgPLixcWwWuz16d/Rdlf3b6tOtT5Gfgj6ZfFr5NA0kAIJHVZuynmTbgU4QbcQ1ACiApMiKJNPRRq0b4BbhZmcZY2EfoVL7uVFKYzTllhsGgwFPXrx4gQQh0HRzfU0qv7pCEE3XvqhPuB/qg/h6WzQyjntQUlNpjMZXRy+QhiuiIpVfF/g0PHkBTxhPjeXP+/IsUT4huOGE9PS0ixxD2VGYL0uIziloI4MBmt8x0MbDxUFS09OhtXFJIDpxhTS8CNHnifJBIaHZRdLThTl5rg+Qp5uPZ0qcqs8PwUNLJkBZ1whaRoomT860j2/t9218nE7wEdLwIL3VDzMM/dP8DdHAGtMAQrnSZncHJ2DwB7IbtF0Uu0bba2aYmQKw2rX4ss2b64StkqvNxfKSt4ndy0n7fvZ+oloWuG8is2M1b7VjbaKfBU3LyE/V0FU8QksLAGAUhCSpnI04KSiAO1NRWRsGvwZSQ8anKIzQGzG8gY4v4Ngi1Pg+Wk3cSDppP94+3jncOkrV3BWL0NLCwk3dIlSt7JPNTAqCJNNlLF2NJbeLXkChii1tT6lT6z8qVkaqWlbmuVH0IYw2QMcXaLRFSDzO3n3re6APN4cWPx9Y1V00w0LJ0NJIkX7qtSlOePFW84LQ/YTN0ssNnXj/PBfTInt7Cqct/hVyClYpdmq3P9RME0YcQb8U5XdjjkrKNId3yqPXQVmJJfo7AIHw/O/k3+AwLuN/rFz5M3z88+wQ8CmQ96bBijt9y80AaiUQfEVr7lRR4GfHhoVTH/8RSl1gMP9NHOiHLEikNtD3HQjUW0QFAfvq3EERpQHvARhkWHBAJq0+k9mG/81FkayxF9031ZqJIrCSKk2+DIQ48bLgNKnTpAHnjS2LMVjun/NFiJElRYRkOHcZUutwghhRTrZbyJYlXqoMmXDyzrdlSZPJkBo1cQg14WyRVEVJlUyNYYhR9sbIQIpsBLXwbVRs1YtCYtd4iZGMYClVkmieYhwDozxCBg2q1O/6bUZcuXFlwyhgexWXiC9zw+GEVCnw0YDfJBAr4i2gghEnpMgy5KjPlj5VWhSCOigWfRWaAAA=) format("woff2");unicode-range:U+20,U+110,U+1EA1,U+1EA7,U+1EC7,U+1EC9,U+1EDD}
+</style>
+<!-- Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+</svg>
