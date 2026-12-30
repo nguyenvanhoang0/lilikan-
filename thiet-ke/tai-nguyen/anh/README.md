@@ -1,6 +1,6 @@
 # Ảnh bàn vẽ, giấy ghi chú, tĩnh vật
 
-Sơ đồ và màn hình của app ở [`giao-dien/`](giao-dien/README.md).
+Sơ đồ và màn hình của app ở [`giao-dien/`](giao-dien/README.md). Bộ công cụ theo thể loại ở [`bo-cong-cu/`](bo-cong-cu/README.md).
 
 Chủ dự án cung cấp ngày 29/12/2026. Đây là tệp gốc, chưa nén: đưa lên trang thì xuất WebP hoặc AVIF đúng cỡ trước.
 

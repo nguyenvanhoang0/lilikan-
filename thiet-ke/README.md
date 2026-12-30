@@ -39,6 +39,7 @@ Tám phiếu độc lập, nhận song song. **Một phiên chỉ làm một phi
 | `tai-nguyen/mau-sac-app.css` | Màu năm chủ đề của app, chỉ dùng trong phần «Chọn màu trang viết» |
 | `tai-nguyen/logo/` | Dấu Lilikan |
 | [`tai-nguyen/anh/giao-dien/`](tai-nguyen/anh/giao-dien/README.md) | 36 ảnh sơ đồ và màn hình trong thiết kế của app: mạng quan hệ, gia phả, Timeline, lịch, «ai biết gì», cây cảnh. Đọc dòng «Trên app» trước khi dùng |
+| [`tai-nguyen/anh/bo-cong-cu/`](tai-nguyen/anh/bo-cong-cu/README.md) | Mười ba gói theo thể loại của app: mỗi thể loại Lilikan mở công cụ nào, kèm ảnh. Đọc trước khi chọn nội dung của trang |
 | [`tai-nguyen/anh/`](tai-nguyen/anh/README.md) | Bàn vẽ, giấy ghi chú, tĩnh vật |
 
 - **Màu:** `--nen` nền trang, `--giay` nền phần nổi, `--chu`, `--chu-phu`, `--nhan` (nút, chỗ quan trọng), `--chu-tren-nhan`, `--nhan-hai`. Được thêm tối đa **hai** màu cho hình vẽ, ghi ở `ghi-chu.md`. Trang chỉ có một bảng màu, không theo chế độ sáng tối của máy.
