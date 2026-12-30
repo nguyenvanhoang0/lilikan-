@@ -19,6 +19,6 @@ Sáu gáy khác giữ màu của tầng hai. Chữ trên nhãn gáy dùng mực 
 
 Hai nửa sách dùng chung một đường bờ lật gương. Bên gốc có chùm lá, bên dịch có sóng. Các mảng SVG ghép sát nhau. Dấu lili lấy từ `logo-sang.svg` và đổi màu theo trang. Cormorant Infant và Be Vietnam Pro đã cắt theo chữ dùng trong mẫu, kèm giấy phép trong HTML.
 
-Mỗi cặp đoạn dùng chung một nút chọn. Di chuột, chạm hoặc dùng phím mũi tên đều làm nổi hai bên. Trên màn hẹp, lòng sông mở rộng phía dưới để đò rời khỏi vùng chữ.
+Mỗi cặp đoạn dùng chung một nút chọn. Di chuột, chạm hoặc dùng phím mũi tên đều làm nổi hai bên và đổi số trên tờ giấy trong đò. Trên màn hẹp, lòng sông mở rộng phía dưới để đò rời khỏi vùng chữ.
 
 Khi ghép vào trang thật, hai đoạn dài ngắn khác nhau cần chung một hàng cao bằng đoạn dài hơn. Bờ sông và vị trí đò phải thay đổi theo chiều cao các hàng.

@@ -282,6 +282,14 @@ h2 {font-size:clamp(30px,2.85vw,46px);line-height:1.15;margin:10px auto 14px;let
   input:checked + label .passage {outline:2px solid Highlight}
   input:focus-visible + label .passage {outline-style:double}
 }
+/* Số trên tờ giấy đi cùng cặp đoạn đang đối chiếu. */
+.opening:has(:where(#pair-1):checked) {--first:inline;--second:none;--third:none}
+.opening:has(:where(#pair-3):checked) {--first:none;--second:none;--third:inline}
+@media (hover:hover) {
+  .opening:not(:has(:focus-visible)):has([for="pair-1"] .passage:hover) {--first:inline;--second:none;--third:none}
+  .opening:not(:has(:focus-visible)):has([for="pair-2"] .passage:hover) {--first:none;--second:inline;--third:none}
+  .opening:not(:has(:focus-visible)):has([for="pair-3"] .passage:hover) {--first:none;--second:none;--third:inline}
+}
 
 </style>
 </head>
@@ -391,30 +399,34 @@ h2 {font-size:clamp(30px,2.85vw,46px);line-height:1.15;margin:10px auto 14px;let
 
         <g id="boat">
       <path class="ink" d="M36 180Q162 166 319 180L273 187H65ZM142 192l112-2-8 4Z"/>
-      <!-- Lòng đò, người chống sào và mui nan. -->
+      <!-- Đoạn văn trên đò mang cùng số với hai đoạn trên bờ. -->
       <path class="ink" d="M8 121Q177 149 350 103L302 158 58 162Z"/>
-      <path class="ink" d="M69 85L90 88Q81 112 107 140H91L78 111 67 141H53Z"/>
-      <path class="paper" d="M80 30l17 6 2 9-3 1-1 7-8-2-1 8-11-3Z"/>
-      <path class="line" d="M80 30l17 6 2 9-3 1-1 7-8-2-1 8-11-3Z"/>
-      <path class="ink" d="M64 35Q59 52 75 56L89 42V31Z"/>
-      <path class="clay" d="M63 46L84 51Q93 57 91 70L76 99 51 92Z"/>
-      <path class="line" d="M63 46L84 51Q93 57 91 70L76 99 51 92Z"/>
-      <path class="sun" d="M44 31L77 9 111 39Q77 44 44 31Z"/>
-      <path class="clay" d="M46 32Q84 36 111 39Q62 49 46 32"/>
-      <path class="line" d="M44 31L77 9 111 39Q77 44 44 31ZM78 14L91 32"/>
-      <path class="line" style="stroke-width:4" d="M124 28L12 193"/>
-      <path class="paper" d="M80 72L111 51L115 57 89 79ZM83 68L98 71 93 81 68 80Z"/>
-      <path class="line" d="M80 72L111 51L115 57 89 79ZM83 68L98 71 93 81 68 80Z"/>
-      <path class="clay" d="M70 53L87 67 71 87 61 76"/>
-      <path class="line" d="M70 53L87 67 71 87 61 76"/>
+      <g transform="translate(10 2)">
+      <g transform="rotate(-9 86 110)">
+        <path class="clay" d="M36 24H113V144H36Z"/>
+        <path class="line" d="M36 24H113V144H36Z"/>
+        <path class="paper" d="M46 12H119L143 36V148H46Z"/>
+        <path class="sun" d="M119 12V36H143Z"/>
+        <path class="line" d="M46 12H119L143 36V148H46ZM119 12V36H143"/>
+        <g class="ink" font-family="Cormorant,serif" font-weight="600" font-size="34">
+          <text x="57" y="49" style="display:var(--first,none)">01</text>
+          <text x="57" y="49" style="display:var(--second,inline)">02</text>
+          <text x="57" y="49" style="display:var(--third,none)">03</text>
+        </g>
+        <path class="sun" d="M55 62H132V101H55Z"/>
+        <path class="line" style="stroke-width:4" d="M62 71H121M62 82H114M62 93H98M62 115H84"/>
+      </g>
+      <path class="clay" d="M108 92Q111 55 132 33L139 40 138 27Q160 6 200 2Q194 27 177 44L160 48 171 51 147 71 134 72 140 76Z"/>
+      <path class="line" d="M108 92Q111 55 132 33L139 40 138 27Q160 6 200 2Q194 27 177 44L160 48 171 51 147 71 134 72 140 76Z"/>
+      <path class="ink" d="M86 125Q116 65 187 14Q128 63 94 123Z"/>
+      <path class="sun" d="M155 34L169 18 152 28ZM146 63L160 52 149 56Z"/>
+      </g>
       <path class="sun" d="M134 148C131 101 141 64 175 63L235 59Q278 58 277 135Z"/>
       <path class="clay" d="M134 148Q160 87 229 79L224 137Z"/>
       <path class="line" d="M134 148C131 101 141 64 175 63L235 59Q278 58 277 135M152 137Q149 72 189 62M176 125Q175 66 214 61M150 95L205 92M158 78L213 75M146 112L197 109"/>
       <path class="sun" d="M195 141Q195 59 236 59T277 134Z"/>
       <path class="line" d="M195 141Q195 59 236 59T277 134Z"/>
       <path class="ink" d="M206 142Q207 69 236 69T267 134Z"/>
-      <path class="paper" d="M215 140L216 123 223 123 217 94 246 88 255 124 260 129 258 140Z"/>
-      <path class="line" d="M222 122L253 116M224 101L240 98M225 107L242 104M216 129L253 124"/>
       <path class="sun" d="M213 74Q221 59 235 59T259 71Z"/>
       <path class="clay" d="M7 120Q152 172 351 103Q327 156 282 179H73Q44 168 7 120"/>
       <path class="line" d="M7 120Q152 172 351 103Q327 156 282 179H73Q44 168 7 120Z"/>
@@ -457,9 +469,9 @@ h2 {font-size:clamp(30px,2.85vw,46px);line-height:1.15;margin:10px auto 14px;let
       <use href="#ripples"/>
       <path class="line" d="M513 550l-6 6 5 6m-1 7-6 6 5 6m0 8-6 6 5 6"/>
       <path class="line" d="M928 548q7 4 2 10m1 9q7 5 1 11m0 10q8 5 1 11"/>
-      <use href="#boat" transform="translate(555 433) scale(.925)"/>
       <use href="#bank"/>
       <use href="#bank" transform="translate(1440) scale(-1 1)"/>
+      <use href="#boat" transform="translate(555 433) scale(.925)"/>
       <path class="clay" d="M198 713L228 711V799L213 784 198 802Z"/>
       <path class="line" d="M198 713V802L213 784 228 799V711"/>
       <use href="#edge"/>
@@ -485,7 +497,7 @@ h2 {font-size:clamp(30px,2.85vw,46px);line-height:1.15;margin:10px auto 14px;let
       <path class="line" d="M0 296Q84 264 195 320Q306 264 390 296M0 698Q104 683 195 750Q286 683 390 698M0 704Q77 692 165 738M238 733Q302 696 390 704"/>
       <path class="water" d="M195 320C137 403 175 493 148 572Q136 609 60 698Q122 703 195 750Q268 703 330 698Q254 609 247 572C215 493 253 403 195 320Z"/>
       <path class="light" d="M187 351h12m-26 38h23m1 18h27m-57 20h13m10 19h37m-62 29h26m22 31h12m-57 18h10m10 20h26m-55 18h28m-76 119h47m-34 11h59m28 0h50m-84 12h52m-42 18h16"/>
-      <use href="#boat" transform="translate(113 585) scale(.46)"/>
+      <use href="#boat" transform="translate(118 594) scale(.44)"/>
       <use href="#tuft" transform="translate(173 357) scale(.38)"/>
       <use href="#tuft" transform="translate(217 357) scale(-.38 .38)"/>
       <use href="#fan" transform="translate(77 335) scale(.72)"/>
