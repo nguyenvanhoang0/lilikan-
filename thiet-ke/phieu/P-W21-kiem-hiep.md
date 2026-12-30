@@ -14,12 +14,12 @@ Màu `../tai-nguyen/mau/kiem-hiep.css`, phông `../tai-nguyen/phong-nhung/kiem-h
 
 ## Ý chính
 
-Trang chủ là **một nét bút**: đường đao vạch chéo qua trang từ lời hứa tới chân trang, bên này là bến, bên kia là sông.
+Trang chủ là **một nét bút**: đường đao vạch chéo qua trang từ câu giới thiệu tới chân trang, bên này là bến, bên kia là sông.
 
 ## Bố cục
 
 - Bố cục lệch, nhiều khoảng trống; nội dung nằm hai phía của nét chéo. Không khung, không ô, không viền.
-- Lời hứa đặt thấp, bên phải, chữ lớn; phần trên là sương và mặt nước.
+- Câu giới thiệu đặt thấp, bên phải, chữ lớn; phần trên là sương và mặt nước.
 - Trên điện thoại: nét dựng đứng ở mép trái, vẫn liền mạch.
 
 ## Hình

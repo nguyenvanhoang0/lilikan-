@@ -1,5 +1,7 @@
 # Ảnh bàn vẽ, giấy ghi chú, tĩnh vật
 
+Sơ đồ và màn hình của app ở [`giao-dien/`](giao-dien/README.md).
+
 Chủ dự án cung cấp ngày 29/12/2026. Đây là tệp gốc, chưa nén: đưa lên trang thì xuất WebP hoặc AVIF đúng cỡ trước.
 
 | Tệp | Nội dung | Cỡ (px) | Tên gốc |

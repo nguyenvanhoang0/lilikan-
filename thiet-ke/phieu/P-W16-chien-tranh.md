@@ -19,7 +19,7 @@ Trang chủ là **chồng thư đi qua chiến tuyến**, đọc theo ngày. Tru
 ## Bố cục
 
 - Trục dọc là ngày tháng ở lề trái, thư xếp lệch nhau theo ngày; giữa hai lá thư có khoảng trống rộng, càng về cuối càng yên.
-- Lời hứa viết như dòng đầu của một lá thư, chữ khuôn tô lớn, căn trái, chiếm trọn bề ngang.
+- Câu giới thiệu viết như dòng đầu của một lá thư, chữ khuôn tô lớn, căn trái, chiếm trọn bề ngang.
 - Nút tải là con dấu bưu cục.
 
 ## Hình

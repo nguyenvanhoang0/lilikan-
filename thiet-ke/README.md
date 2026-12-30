@@ -36,6 +36,8 @@ Tám phiếu độc lập, nhận song song. **Một phiên chỉ làm một phi
 | `tai-nguyen/tinh-nang.md` | Được nói gì, không được nói gì về app |
 | `tai-nguyen/mau-sac-app.css` | Màu năm chủ đề của app, chỉ dùng trong phần «Chọn màu trang viết» |
 | `tai-nguyen/logo/` | Dấu Lilikan |
+| [`tai-nguyen/anh/giao-dien/`](tai-nguyen/anh/giao-dien/README.md) | 36 ảnh sơ đồ và màn hình trong thiết kế của app: mạng quan hệ, gia phả, Timeline, lịch, «ai biết gì», cây cảnh. Đọc dòng «Trên app» trước khi dùng |
+| [`tai-nguyen/anh/`](tai-nguyen/anh/README.md) | Bàn vẽ, giấy ghi chú, tĩnh vật |
 
 - **Màu:** `--nen` nền trang, `--giay` nền phần nổi, `--chu`, `--chu-phu`, `--nhan` (nút, chỗ quan trọng), `--chu-tren-nhan`, `--nhan-hai`. Được thêm tối đa **hai** màu cho hình vẽ, ghi ở `ghi-chu.md`. Trang chỉ có một bảng màu, không theo chế độ sáng tối của máy.
 - **Phông:** tiêu đề dùng phông của thể loại, đoạn truyện dùng Source Serif 4, còn lại Be Vietnam Pro. Phông tiêu đề chỉ có một độ đậm, không ép đậm hay nghiêng giả. Tất cả theo SIL OFL 1.1, giấy phép ở `tai-nguyen/phong/`.
@@ -58,7 +60,7 @@ Tương phản đã đo, chữ thường cần từ 4,5:
 
 Thứ tự và cách trình bày tùy ý chính của phiếu, miễn là đủ:
 
-1. Tên Lilikan, lời hứa **«Mở Lilikan là có thể viết ngay.»** và nút «Sắp có bản thử». Cả ba thấy ngay khi mở, ở cả 1.440 và 390 px.
+1. Tên Lilikan, câu giới thiệu **«Một không gian sáng tác biết ghi nhớ.»** và nút «Sắp có bản thử». Cả ba thấy ngay khi mở, ở cả 1.440 và 390 px.
 2. Một câu nói rõ đây là ứng dụng viết truyện dài trên Windows. Thể loại chỉ là không khí: viết thể loại nào cũng dùng được.
 3. Ít nhất ba tính năng, có hình minh họa bằng HTML và CSS theo giao diện thật, dùng chữ của truyện mẫu.
 4. «Chọn màu trang viết»: năm chủ đề của app trên cùng một đoạn văn, đổi được, nằm gọn trong một khung.
@@ -71,12 +73,12 @@ Thứ tự và cách trình bày tùy ý chính của phiếu, miễn là đủ:
 - **Không lặp lại** các nếp của đợt 1: chữ bên trái và tranh bên phải, dòng nhãn nhỏ viết hoa có gạch ngang phía trên tiêu đề, các dải ngang đều nhau, thẻ bo góc có bóng đổ, cảnh sông nước có mặt trời và hàng dừa.
 - Bố cục phải đến từ ý chính. Bỏ hình đi mà trang thành một trang giới thiệu thường thì chưa đạt.
 - Một chỗ thật táo bạo, phần còn lại lặng. Đừng rải trang trí khắp nơi.
-- Chữ của trang (nhãn, nút, câu dẫn) vẫn rõ ràng, thường ngày. Không viết nhại giọng thể loại ở nút bấm hay hướng dẫn.
+- Chữ của trang viết theo [giọng kể](giong-ke.md): có cảm xúc, có cảnh, không phải bản liệt kê tính năng. Riêng nút bấm, nhãn và hướng dẫn vẫn rõ ràng, không nhại giọng thể loại.
 
 ## 5. Quy tắc giữ nguyên
 
 - Chỉ nói điều có trong `tinh-nang.md`. Không số liệu, lời khen, giải thưởng khi chưa có thật; không hứa ngày; không so với sản phẩm khác.
-- Hình do người làm phiếu tự vẽ hoặc tự tạo cho phiếu này, ghi cách làm ở `ghi-chu.md`. Không dùng nhân vật, tranh, bìa sách, phim, trò chơi có thật; không vẽ theo phong cách của một tác giả cụ thể.
+- Hình do người làm phiếu tự vẽ, tự tạo cho phiếu này, hoặc lấy trong `tai-nguyen/anh/`; ghi cách làm, tên ảnh ở `ghi-chu.md`. Không dùng nhân vật, tranh, bìa sách, phim, trò chơi có thật; không vẽ theo phong cách của một tác giả cụ thể.
 - Không gọi mạng, không thư viện ngoài. JavaScript dưới 20 KB, viết tay.
 - Nhiều nhất một chuyển động tự chạy, dưới 1,5 giây, chạy một lần. Khách bật giảm chuyển động thì không có. Tắt JavaScript vẫn đọc đủ.
 - Không cuộn cưỡng ép, video hay tiếng tự phát, nền hạt bay, con trỏ tùy biến.
@@ -98,8 +100,9 @@ Phiếu không nói rõ thì chọn cách hẹp nhất, ghi vào Câu hỏi cho 
 
 - [ ] Mở `index.html` bằng trình duyệt thật, ngoại tuyến: không lỗi ở bảng điều khiển, không gọi mạng.
 - [ ] 360, 390, 768, 1.440, 1.920 px: không cuộn ngang, chữ không đè hình.
-- [ ] Ở 1.440 × 900 và 390 × 844: tên, lời hứa, nút thấy ngay, không bị cắt.
+- [ ] Ở 1.440 × 900 và 390 × 844: tên, câu giới thiệu, nút thấy ngay, không bị cắt.
 - [ ] Đủ bảy phần ở mục 3.
+- [ ] Chữ đạt các ô ở mục 6 của [giọng kể](giong-ke.md).
 - [ ] Mọi chữ tương phản từ 4,5:1, kể cả chữ nằm trên hình; đích bấm từ 44 px trên điện thoại; dùng được bằng bàn phím, thấy rõ chỗ đang chọn.
 - [ ] Tiêu đề có dấu chồng (ẫ, ổ, ữ) không bị cắt ở dòng đầu hay đè dòng trên.
 - [ ] Giảm chuyển động thì đứng yên; tắt JavaScript vẫn đọc đủ.
@@ -113,7 +116,8 @@ Phiếu không nói rõ thì chọn cách hẹp nhất, ghi vào Câu hỏi cho 
 ```text
 Bạn nhận phiếu P-W14 của trang web Lilikan, ứng dụng viết truyện dài trên Windows.
 Mọi thứ ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Lấy main mới nhất. Không có quyền đẩy thì dừng, báo lại.
-Đọc trọn thiet-ke/README.md, rồi phiếu thiet-ke/phieu/P-W14-*.md, truyện mẫu và tài nguyên phiếu nêu. Mở thiet-ke/tai-nguyen/xem-truoc.html để thấy màu và phông.
+Đọc trọn thiet-ke/README.md và thiet-ke/giong-ke.md, rồi phiếu thiet-ke/phieu/P-W14-*.md, truyện mẫu và tài nguyên phiếu nêu. Mở thiet-ke/tai-nguyen/xem-truoc.html để thấy màu và phông, xem ảnh sơ đồ ở thiet-ke/tai-nguyen/anh/giao-dien/.
+Viết chữ có cảm xúc: bắt đầu từ một khoảnh khắc của người viết rồi mới tới Lilikan làm gì. Đừng liệt kê tính năng.
 Không xem mẫu của phiếu khác, kể cả đợt 1.
 Trước khi viết mã, ghi vào PR nháp: bố cục trong một câu, chỗ táo bạo duy nhất, và ba thứ sẽ không làm. Sau đó mới dựng.
 Dựng xong phải mở bằng trình duyệt thật, chụp 1.440 và 390 px, tự nhìn lại ảnh như người lạ và sửa ít nhất một lượt rồi mới nộp.
@@ -125,8 +129,8 @@ Kết thúc bằng: liên kết PR, ô Nghiệm thu nào chưa đạt, câu hỏ
 
 ```text
 Bạn duyệt PR của phiếu P-W14 ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Bạn không phải phiên đã làm PR này.
-Đọc thiet-ke/README.md và phiếu thiet-ke/phieu/P-W14-*.md.
+Đọc thiet-ke/README.md, thiet-ke/giong-ke.md và phiếu thiet-ke/phieu/P-W14-*.md.
 Mở index.html bằng trình duyệt thật, ngoại tuyến, ở 360, 390, 768, 1.440, 1.920 px; thử bàn phím, giảm chuyển động, tắt JavaScript. Kiểm từng ô Nghiệm thu chung và riêng, đối chiếu mọi câu nói về app với tai-nguyen/tinh-nang.md.
 Không sửa mã, không gộp. Đăng một Review: dòng đầu «Đạt» hoặc «Cần sửa» kèm commit, rồi mục Chặn, Nên sửa, mỗi mục có cách tái hiện.
-Đẹp hay xấu để chủ dự án chọn. Riêng việc lặp lại nếp đợt 1 (mục 4) hoặc bố cục không theo ý chính của phiếu thì là lỗi Chặn.
+Đọc thành tiếng mọi câu trên trang: câu nào chỉ nêu tính năng, thay tên app khác vào vẫn đúng, thì ghi vào Nên sửa kèm lý do. Đẹp hay xấu để chủ dự án chọn. Riêng việc lặp lại nếp đợt 1 (mục 4) hoặc bố cục không theo ý chính của phiếu thì là lỗi Chặn.
 ```

@@ -20,7 +20,7 @@ Trang chủ là **mặt bằng ngôi nhà** ban đêm. Người xem cầm đèn 
 
 - Trang là một mặt bằng nhìn từ trên: hành lang chạy dọc, mỗi phần là một phòng có cửa; các phòng rộng hẹp khác nhau.
 - Tám cánh cửa có số. Cuối trang, chỗ đáng lẽ là tường, có cánh thứ chín: chân trang.
-- Lời hứa nằm ở phòng ngoài, có ánh đèn; chữ quan trọng không bao giờ nằm trong bóng tối.
+- Câu giới thiệu nằm ở phòng ngoài, có ánh đèn; chữ quan trọng không bao giờ nằm trong bóng tối.
 
 ## Hình
 

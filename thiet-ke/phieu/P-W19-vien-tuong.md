@@ -19,7 +19,7 @@ Trang chủ là **nhật ký trực trạm**. Mỗi phần là một bản ghi c
 ## Bố cục
 
 - Dải nhật ký nằm lệch phải, bên trái là khoảng không gian trống với quỹ đạo chạy xuyên suốt trang; mỗi bản ghi bám vào một điểm trên quỹ đạo.
-- Lời hứa là bản ghi đầu tiên, ngày thứ 412, chữ lớn, có con trỏ đứng yên.
+- Câu giới thiệu là bản ghi đầu tiên, ngày thứ 412, chữ lớn, có con trỏ đứng yên.
 - Số liệu kiểu ngày trực, độ trễ chỉ là của truyện; ghi rõ là truyện.
 
 ## Hình

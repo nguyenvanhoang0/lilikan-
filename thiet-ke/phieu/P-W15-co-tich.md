@@ -19,7 +19,7 @@ Trang chủ là một **cuốn sách cắt giấy**: mỗi phần là một cả
 ## Bố cục
 
 - Mỗi cảnh chiếm trọn bề ngang, mép dưới là đường cắt giấy tạo mặt đất của cảnh kế; chữ nằm trong khoảng trống của cảnh, không nằm trong ô.
-- Lời hứa ở giữa cảnh đầu, dưới vòm lá, như tên truyện trên bìa.
+- Câu giới thiệu ở giữa cảnh đầu, dưới vòm lá, như tên truyện trên bìa.
 - Chữ thân to hơn các mẫu khác (từ 19 px), dòng ngắn.
 
 ## Hình

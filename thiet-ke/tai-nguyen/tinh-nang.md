@@ -1,5 +1,7 @@
 # Được nói gì về app
 
+Danh sách này là **sự thật để kể**, không phải câu chữ để dán lên trang. Cách kể: [giọng kể](../giong-ke.md).
+
 - **Tạo lúc** 2026-12-29 10:40 (UTC+07:00)
 - **Nguồn** Chép từ [tài nguyên web ở kho app](https://github.com/nguyenvanhoang0/Lilikan/blob/main/docs/web/tai-nguyen/tinh-nang.md), rút gọn. Khác nhau thì báo TL.
 
