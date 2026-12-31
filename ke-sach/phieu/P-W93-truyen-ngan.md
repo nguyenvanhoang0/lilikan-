@@ -1,8 +1,8 @@
 # P-W93 · Trang thể loại · Truyện ngắn
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** S · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,9 +17,15 @@
 
 ## Ảnh
 
-Ảnh của trang: [`qua-mong-va-la`](../../thiet-ke/tai-nguyen/anh/web/qua-mong-va-la-1600.webp) (bản nhỏ `qua-mong-va-la-800.webp`). Màu chính trong ảnh: `#431412`, `#AF6F4A`, `#664126`, `#EAAB87`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Một chiếc ô khép tựa vào hiên, dưới chân có một vũng nước nhỏ. Chỉ vậy.
 
-**Đặt ảnh:** trang vắng nhất của đợt. Ảnh **không** tràn: chỉ một ô nhỏ, rộng bằng một phần ba trang, đặt lệch, cắt sát vào nhánh hoa vàng hoặc chiếc bát quả. Quanh nó là nền phẳng.
+**Màu gợi ý:** `#A8BFA3` rêu nhạt, `#33413A` lục xám, `#C96F4A` đất, `#F7F6F0` giấy.
+
+**Lấy chất liệu từ:** [`qua-mong-va-la`](../tham-khao/phong-cach/qua-mong-va-la.webp). Xem cách một đồ vật nhỏ có đủ ba sắc độ. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** trang vắng nhất của đợt. Tranh **không** tràn: chỉ một ô nhỏ rộng bằng một phần ba trang, đặt lệch, nền của tranh trùng nền trang nên không thấy khung. Cảnh này vẽ SVG là hợp nhất.
 
 ## Sơ đồ nối vào ảnh
 

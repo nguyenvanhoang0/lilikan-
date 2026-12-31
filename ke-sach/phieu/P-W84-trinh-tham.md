@@ -1,8 +1,8 @@
 # P-W84 · Trang thể loại · Trinh thám
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,15 +17,21 @@
 
 ## Ảnh
 
-Ảnh của trang: [`ho-dem-day-duoc`](../../thiet-ke/tai-nguyen/anh/web/ho-dem-day-duoc-1600.webp) (bản nhỏ `ho-dem-day-duoc-800.webp`). Màu chính trong ảnh: `#061B2B`, `#274062`, `#5C4D3E`, `#9A7F5E`, `#F7DEB9`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Mặt ngoài một nhà trọ ba tầng ban đêm, nhìn thẳng: hai mươi mấy ô cửa sổ, vài ô sáng vàng, vài ô tối, một ô khép hờ. Không bóng người.
 
-**Đặt ảnh:** ảnh ngang tràn chiều rộng, phần tối phía dưới và bên trái là chỗ cho chữ. Màu vàng của gáy chỉ xuất hiện ở đốm đuốc, nút và chỗ cần nhìn.
+**Màu gợi ý:** `#F5C636` vàng, `#14233A` lam đêm, `#2F4560` lam, `#7A5B3A` gỗ, `#F4E7C3` kem.
+
+**Lấy chất liệu từ:** [`ho-dem-day-duoc`](../tham-khao/phong-cach/ho-dem-day-duoc.webp). Xem cách cảnh đêm vẫn rõ hình nhờ ba sắc độ lam, và đốm sáng nhỏ không có quầng. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng; mặt nhà ở nửa phải, trời đêm phẳng ở nửa trái cho chữ. Vàng chỉ có ở cửa sổ, nút và chỗ cần nhìn.
 
 ## Sơ đồ nối vào ảnh
 
-Dãy đuốc trên sườn núi là các cảnh. Ở phần sau, dãy đuốc xuống thành một bảng phẳng: mỗi hàng một người, mỗi cảnh một đốm; sáng là đã biết, tối là chưa, đốm khuyết là tin sai. Chọn một cảnh thì cả cột sáng lên. Nhãn: «Nhân chứng», «Người gác cổng», «Người thứ ba», «Độc giả».
+Dãy cửa sổ tầng dưới cùng chạy tiếp ra khỏi ảnh thành một bảng phẳng: mỗi hàng một người, mỗi cảnh một ô cửa; sáng là đã biết, tối là chưa, khép hờ là tin sai. Chọn một cảnh thì cả cột sáng lên. Nhãn: «Nhân chứng», «Người gác cổng», «Người thứ ba», «Độc giả».
 
-**Tránh:** Kính lúp, dấu vân tay, máu, bảng ghim dây đỏ; làm đuốc phát quầng.
+**Tránh:** Bóng người sau rèm, kính lúp, dấu vân tay, máu, bảng ghim dây đỏ; mưa đêm.
 
 ## Lilikan làm được gì ở đây
 

@@ -1,8 +1,8 @@
 # P-W78 · Trang chủ · Kệ sách trong vườn
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -14,7 +14,7 @@ Kệ sách đặt ngoài vườn, trước những tán lá lớn. Lá là phôn
 
 ## Ảnh
 
-Được tạo **một** ảnh mới, khổ ngang, làm nền cho màn hình đầu: vườn lá nhiệt đới Việt Nam (chuối, dương xỉ, trầu bà, dây hoa) ở hai mép và phía dưới, phần giữa là mảng trời hoặc tường sáng gần như trống để đặt chữ. Bản cho 390 px tạo riêng khổ dọc, tính chung là một ảnh. Lá mẫu để theo: [`rung-day-leo-hoa-cam`](../../thiet-ke/tai-nguyen/anh/web/rung-day-leo-hoa-cam-1600.webp), [`chim-xanh-ben-vo-dat`](../../thiet-ke/tai-nguyen/anh/web/chim-xanh-ben-vo-dat-1600.webp). Không tạo được ảnh thì đừng nhận phiếu này.
+Được tạo **một** ảnh mới, khổ ngang, làm nền cho màn hình đầu: vườn lá nhiệt đới Việt Nam (chuối, dương xỉ, trầu bà, dây hoa) ở hai mép và phía dưới, phần giữa là mảng trời hoặc tường sáng gần như trống để đặt chữ. Bản cho 390 px tạo riêng khổ dọc, tính chung là một ảnh. Xem cách chia mảng trên lá ở: [`rung-day-leo-hoa-cam`](../tham-khao/phong-cach/rung-day-leo-hoa-cam.webp), [`chim-xanh-ben-vo-dat`](../tham-khao/phong-cach/chim-xanh-ben-vo-dat.webp). Không tạo được ảnh thì đừng nhận phiếu này.
 
 ## Cách làm
 

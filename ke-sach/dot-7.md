@@ -1,7 +1,7 @@
 # Web đợt 7 · Mảng màu
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Mười bảy phiếu độc lập, nhận song song, một phiên một phiếu. **Tệp này đứng trước [README chung](README.md):** chỗ nào khác nhau thì theo đây. Ở README chung chỉ còn dùng mục 3 (địa chỉ, màu gáy), mục 5 (nội dung), mục 6 (tìm kiếm) và mục 8 (thứ tự vẽ).
 
@@ -23,31 +23,35 @@ Mười bảy phiếu độc lập, nhận song song, một phiên một phiếu
 - Mép mảng mịn và gọn. Hình to, ít chi tiết; chi tiết dồn vào một chỗ, chỗ khác để nghỉ.
 - Một hướng sáng cho cả trang. Bóng đổ là một mảng màu cứng.
 
-Chuẩn để so: [sáu mẫu cắt từ ảnh thật cỡ](tham-khao/mang-mau.webp).
+Mẫu chất liệu: [sáu mảnh cắt ở cỡ thật](tham-khao/mang-mau.webp) từ bộ ảnh của chủ dự án.
 
 ![](tham-khao/mang-mau.webp)
 
 ## 2. Ảnh AI: được dùng tới đâu
 
-**Mặc định dùng ảnh có sẵn.** Chủ dự án đã đưa 13 ảnh vào kho; bản WebP hai cỡ ở [`tai-nguyen/anh/web/`](../thiet-ke/tai-nguyen/anh/web/). Mỗi trang một ảnh, xem bảng mục 3. **Chỉ P-W77, P-W78, P-W90 được tạo ảnh mới,** mỗi phiếu một ảnh.
+**Bộ ảnh của chủ dự án chỉ để học chất liệu và phong cách.** Mười ba ảnh xem ở [`tham-khao/phong-cach/`](tham-khao/phong-cach/). Không đưa ảnh nào trong đó lên trang, kể cả cắt nhỏ, lật, đổi màu; không vẽ lại cảnh, bố cục hay vật trong ảnh; không đưa ảnh vào công cụ để biến đổi từ nó. Được cho công cụ xem làm mẫu **phong cách,** nếu ảnh ra là một cảnh khác hẳn.
+
+**Mỗi trang có một cảnh riêng,** ghi ở phiếu. Cảnh đó tạo bằng AI hoặc vẽ SVG đều được.
 
 | Được | Không |
 |---|---|
-| Một ảnh lớn ở màn hình đầu, thêm nhiều nhất một mảnh cắt nhỏ của **chính ảnh đó** ở phần sau | Hai ảnh khác nhau trong một trang; ảnh làm nền suốt trang |
-| Ảnh là phong cảnh, cây cỏ, đồ vật, chim thú nhỏ | Mặt người, nhân vật, bàn tay, đám đông |
+| Nhiều nhất **một** ảnh AI mỗi trang, ở màn hình đầu; thêm nhiều nhất một mảnh cắt nhỏ của chính ảnh đó ở phần sau | Hai ảnh AI trong một trang; ảnh làm nền suốt trang |
+| Ảnh là phong cảnh, cây cỏ, nhà cửa, đồ vật, chim thú nhỏ | Mặt người, nhân vật, bàn tay, đám đông |
 | Sách, kệ, biểu tượng, sơ đồ, nút, logo, chữ: SVG và HTML | Ảnh có chữ, logo, giao diện app, sơ đồ; ảnh vẽ cuốn sách thay cho SVG |
-| Cắt khung, cắt theo mép vật, đổi cỡ | Sửa ảnh bằng AI; phủ lớp mờ, làm nhòe, chỉnh màu cả ảnh |
+| Cắt khung, cắt theo mép vật, đổi cỡ ảnh mình tạo | Phủ lớp mờ, làm nhòe, chỉnh màu cả ảnh |
 
-**Ảnh và hình vẽ phải thành một bức:** màu của trang lấy từ ảnh; ít nhất một thứ trong ảnh đi tiếp ra ngoài mép ảnh bằng SVG cùng màu (dòng sông, tàu lá, bức tường, dãy đuốc). Không đặt ảnh trong khung bo góc như thẻ. Chữ nằm ở chỗ thoáng của ảnh, hoặc trên mảng phẳng nối liền với một mảng trong ảnh.
+P-W79 và P-W80 không dùng ảnh AI.
 
-**Khi được tạo ảnh mới:**
+**Ảnh và hình vẽ phải thành một bức:** màu của trang lấy từ ảnh; ít nhất một thứ trong ảnh đi tiếp ra ngoài mép ảnh bằng SVG cùng màu (con đường, bậc đá, cành cây, bức tường). Không đặt ảnh trong khung bo góc như thẻ. Chữ nằm ở chỗ thoáng của ảnh, hoặc trên mảng phẳng nối liền với một mảng trong ảnh.
 
-- Mở xem sáu mẫu ở mục 1 trước. Câu lệnh theo khuôn dưới, điền cảnh và năm màu.
+**Khi tạo ảnh:**
+
+- Mở xem mẫu chất liệu ở mục 1 trước. Câu lệnh theo khuôn dưới, điền cảnh và năm màu của phiếu.
 - Tạo nhiều nhất **bốn** ảnh rồi chọn một. Không đạt thì đổi sang SVG, đừng tạo mãi.
 - Không ghi tên họa sĩ, xưởng phim, trò chơi, tác phẩm nào vào câu lệnh.
 - Xem ảnh ở 100 %, từng góc: lá dính vào nhau, chim thừa chân, bóng ngược hướng sáng thì bỏ.
 - Ghi vào `ghi-chu.md`: công cụ, câu lệnh cuối, số ảnh đã tạo. Nộp ảnh gốc PNG và hai bản WebP.
-- Ảnh mới tránh: trăng hay mặt trời khổng lồ, lâu đài, đảo bay, sao bốn cánh, nét vàng trang trí, tia sáng, núi mờ dần trong sương. Vài ảnh có sẵn có mấy thứ đó thì dùng được, vì chủ dự án đã chọn; đừng lấy chúng làm khuôn.
+- Tránh: trăng hay mặt trời khổng lồ, lâu đài, đảo bay, sao bốn cánh, nét vàng trang trí, tia sáng, núi mờ dần trong sương, vân đá. Bộ ảnh mẫu có vài thứ đó; đừng lấy theo.
 
 ```text
 Flat illustration built only from large, smooth, solid shapes of color with crisp clean edges, like poster gouache or cut paper.
@@ -65,31 +69,31 @@ Scene: <one sentence>. Aspect ratio <16:9 or 2:3>.
 
 | Mẫu | Ảnh | Phiếu |
 |---|---|---|
-| Hoa mảng màu | một ảnh hoa, hoặc không | [P-W77](phieu/P-W77-trang-chu-hoa-mang-mau.md) |
-| Kệ sách trong vườn | một ảnh vườn lá làm nền màn hình đầu | [P-W78](phieu/P-W78-trang-chu-ke-sach-trong-vuon.md) |
-| Mở sách ra là tranh | ảnh có sẵn làm bìa từng cuốn | [P-W79](phieu/P-W79-trang-chu-mo-sach-ra-la-tranh.md) |
+| Hoa mảng màu | một ảnh cành hoa, hoặc SVG | [P-W77](phieu/P-W77-trang-chu-hoa-mang-mau.md) |
+| Kệ sách trong vườn | một ảnh vườn lá mới, nền màn hình đầu | [P-W78](phieu/P-W78-trang-chu-ke-sach-trong-vuon.md) |
+| Mở sách ra là tranh | không ảnh AI, bìa vẽ SVG | [P-W79](phieu/P-W79-trang-chu-mo-sach-ra-la-tranh.md) |
 
 **Bộ hình chung:** [P-W80](phieu/P-W80-bo-hinh-mang-mau.md), kệ, gáy, hoa lá, khung, bảng chất liệu.
 
-**Mười ba trang thể loại,** mỗi trang một ảnh riêng:
+**Mười ba trang thể loại,** mỗi trang một cảnh riêng:
 
-| Cuốn | Địa chỉ | Ảnh | Phiếu |
+| Cuốn | Địa chỉ | Cảnh | Phiếu |
 |---|---|---|---|
-| Kỳ ảo | `/viet-truyen-ky-ao/` | [phe-tich-trang-tim](../thiet-ke/tai-nguyen/anh/web/phe-tich-trang-tim-1600.webp) | [P-W81](phieu/P-W81-ky-ao.md) |
-| Khoa học viễn tưởng | `/viet-truyen-khoa-hoc-vien-tuong/` | [hem-nui-do](../thiet-ke/tai-nguyen/anh/web/hem-nui-do-1600.webp) | [P-W82](phieu/P-W82-vien-tuong.md) |
-| Tiên hiệp | `/viet-truyen-tien-hiep/` | [bien-may-hoang-hon](../thiet-ke/tai-nguyen/anh/web/bien-may-hoang-hon-1600.webp) | [P-W83](phieu/P-W83-tien-hiep.md) |
-| Trinh thám | `/viet-truyen-trinh-tham/` | [ho-dem-day-duoc](../thiet-ke/tai-nguyen/anh/web/ho-dem-day-duoc-1600.webp) | [P-W84](phieu/P-W84-trinh-tham.md) |
-| Ngôn tình | `/viet-truyen-ngon-tinh/` | [ho-sen-duoi-lieu](../thiet-ke/tai-nguyen/anh/web/ho-sen-duoi-lieu-1600.webp) | [P-W85](phieu/P-W85-ngon-tinh.md) |
-| LitRPG | `/viet-truyen-litrpg/` | [cot-thach-anh-tim](../thiet-ke/tai-nguyen/anh/web/cot-thach-anh-tim-1600.webp) | [P-W86](phieu/P-W86-litrpg.md) |
-| Lịch sử | `/viet-truyen-lich-su/` | [vach-nui-hoang-hon](../thiet-ke/tai-nguyen/anh/web/vach-nui-hoang-hon-1600.webp) | [P-W87](phieu/P-W87-lich-su.md) |
-| Đồng nhân | `/viet-truyen-dong-nhan/` | [rung-day-leo-hoa-cam](../thiet-ke/tai-nguyen/anh/web/rung-day-leo-hoa-cam-1600.webp) | [P-W88](phieu/P-W88-dong-nhan.md) |
-| Đời thường | `/viet-truyen-doi-thuong/` | [chim-xanh-ben-vo-dat](../thiet-ke/tai-nguyen/anh/web/chim-xanh-ben-vo-dat-1600.webp) | [P-W89](phieu/P-W89-doi-thuong.md) |
-| Đăng từng kỳ | `/viet-truyen-dang-ky/` | tạo mới | [P-W90](phieu/P-W90-dang-tung-ky.md) |
-| Nhiều Quyển | `/viet-truyen-dai-nhieu-quyen/` | [dong-co-vach-da](../thiet-ke/tai-nguyen/anh/web/dong-co-vach-da-1600.webp) | [P-W91](phieu/P-W91-nhieu-quyen.md) |
-| Cổ tích | `/viet-truyen-co-tich/` | [thac-rung-nhiet-doi](../thiet-ke/tai-nguyen/anh/web/thac-rung-nhiet-doi-1600.webp) | [P-W92](phieu/P-W92-co-tich.md) |
-| Truyện ngắn | `/viet-truyen-ngan-tan-van/` | [qua-mong-va-la](../thiet-ke/tai-nguyen/anh/web/qua-mong-va-la-1600.webp) | [P-W93](phieu/P-W93-truyen-ngan.md) |
+| Kỳ ảo | `/viet-truyen-ky-ao/` | Cây cầu đá nhiều nhịp bắc qua một thung lũng cỏ, bên kia là ngôi làng nhỏ mái nhọn nép vào sườn đồi | [P-W81](phieu/P-W81-ky-ao.md) |
+| Khoa học viễn tưởng | `/viet-truyen-khoa-hoc-vien-tuong/` | Đồng muối phẳng màu lam ngọc trên một hành tinh khác, giữa đồng có một cột mốc cao; ba nguồn sáng nên cột đổ ba cái bóng dài ngắn khác nhau | [P-W82](phieu/P-W82-vien-tuong.md) |
+| Tiên hiệp | `/viet-truyen-tien-hiep/` | Bậc đá men theo sườn núi trồng thông, cứ một quãng lại có một chiếu nghỉ với mái đình nhỏ; bốn chiếu nghỉ nhìn thấy cùng lúc | [P-W83](phieu/P-W83-tien-hiep.md) |
+| Trinh thám | `/viet-truyen-trinh-tham/` | Mặt ngoài một nhà trọ ba tầng ban đêm, nhìn thẳng | [P-W84](phieu/P-W84-trinh-tham.md) |
+| Ngôn tình | `/viet-truyen-ngon-tinh/` | Con hẻm nhìn từ trên xuống, hai ban công đối diện nhau, giàn hoa giấy leo từ ban công này bắc sang ban công kia | [P-W85](phieu/P-W85-ngon-tinh.md) |
+| LitRPG | `/viet-truyen-litrpg/` | Một cây lớn đứng một mình trên đồi, thân tách ba nhánh, mỗi nhánh đeo một loại quả hình khối và màu khác nhau; vài quả còn là nụ | [P-W86](phieu/P-W86-litrpg.md) |
+| Lịch sử | `/viet-truyen-lich-su/` | Bờ sông sạt lộ, nhìn ngang vào mặt cắt của đất | [P-W87](phieu/P-W87-lich-su.md) |
+| Đồng nhân | `/viet-truyen-dong-nhan/` | Đường mòn chạy giữa đồi hoa tím rồi rẽ đôi | [P-W88](phieu/P-W88-dong-nhan.md) |
+| Đời thường | `/viet-truyen-doi-thuong/` | Hiên nhà buổi chiều | [P-W89](phieu/P-W89-doi-thuong.md) |
+| Đăng từng kỳ | `/viet-truyen-dang-ky/` | Đàn én đậu thành hàng trên dây điện, trời sớm chia hai, ba dải phẳng, ngọn cây và mái ngói thấp ở mép dưới | [P-W90](phieu/P-W90-dang-tung-ky.md) |
+| Nhiều Quyển | `/viet-truyen-dai-nhieu-quyen/` | Một dải bờ biển dài | [P-W91](phieu/P-W91-nhieu-quyen.md) |
+| Cổ tích | `/viet-truyen-co-tich/` | Sườn đồi sáu thửa bậc thang, mỗi thửa một thứ | [P-W92](phieu/P-W92-co-tich.md) |
+| Truyện ngắn | `/viet-truyen-ngan-tan-van/` | Một chiếc ô khép tựa vào hiên, dưới chân có một vũng nước nhỏ | [P-W93](phieu/P-W93-truyen-ngan.md) |
 
-Ảnh `thac-rung-dem` để dành cho trang Thế giới. Bảy trang còn lại (Thế giới, Nhân vật, Dòng thời gian, Viết truyện dài, Dịch truyện, Bản thử, Truyện của bạn) mở sau khi chủ dự án chọn chất liệu cho trang chủ.
+Bảy trang còn lại (Thế giới, Nhân vật, Dòng thời gian, Viết truyện dài, Dịch truyện, Bản thử, Truyện của bạn) mở sau khi chủ dự án chọn chất liệu cho trang chủ.
 
 ## 4. Phần chung của mọi trang
 
@@ -102,7 +106,7 @@ Trang thể loại phải trông như bước ra từ trang chủ gốc:
 5. **Dải kệ cuối trang:** các cuốn còn lại cùng tầng, mỗi cuốn một liên kết, chừa chỗ cuốn này, thêm lối «Cả kệ sách».
 6. **Chân trang:** dấu lili, «Truyện nằm trên máy bạn.»
 
-Màu: năm màu lấy từ ảnh, cộng kem `#F7F0E0` và đỏ `#A33B2E` của sợi chỉ. Mỗi màu được có ba sắc độ. Màu gáy sách không tính.
+Màu: năm màu lấy từ cảnh, cộng kem `#F7F0E0` và đỏ `#A33B2E` của sợi chỉ. Mỗi màu được có ba sắc độ. Màu gáy sách không tính.
 
 Phần giữa tự do. Mười ba trang **không** cùng một bố cục: phiếu đã ghi cách đặt ảnh khác nhau.
 
@@ -115,8 +119,9 @@ Phần giữa tự do. Mười ba trang **không** cùng một bố cục: phi�
 
 ## 6. Nghiệm thu chung
 
-- [ ] Đúng ảnh ghi ở phiếu, đúng số ảnh ở mục 2. Không mặt người, không chữ trong ảnh.
-- [ ] **Phép thử cùng tay vẽ:** `canh-mau.png` đưa cho một phiên chưa đọc phiếu, hỏi hình nào không cùng bộ. Chép câu trả lời vào PR.
+- [ ] Đúng cảnh ghi ở phiếu, nhiều nhất một ảnh AI. Không mặt người, không chữ trong ảnh.
+- [ ] **Không có ảnh nào của bộ mẫu trên trang,** nguyên hay cắt; đặt cảnh của trang cạnh mười ba ảnh mẫu thì là một cảnh khác.
+- [ ] **Phép thử cùng chất liệu:** `canh-mau.png` đưa cho một phiên chưa đọc phiếu, hỏi hình nào khác cách vẽ với các hình còn lại. Chép câu trả lời vào PR.
 - [ ] Che ảnh đi, phần còn lại vẫn là một trang đẹp và đủ nghĩa.
 - [ ] Hình vẽ thêm không có chuyển sắc, nhòe, quầng sáng, vân, nét viền, khung khâu đứt nét. Dán lệnh đã dùng để kiểm.
 - [ ] Ít nhất một thứ trong ảnh đi tiếp ra ngoài bằng SVG, chỗ nối khớp màu ở 390, 1.440 và 1.920 px.
@@ -137,9 +142,9 @@ Phần giữa tự do. Mười ba trang **không** cùng một bố cục: phi�
 Bạn nhận phiếu P-W85 của trang web Lilikan, công cụ viết truyện dài trên Windows.
 Mọi thứ ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Lấy main mới nhất. Không có quyền đẩy thì dừng, báo lại.
 Tìm PR đang mở có mã P-W85 ở kho đó; có rồi thì dừng, báo lại. Chưa có thì mở PR nháp ngay.
-Đọc trọn ke-sach/dot-7.md và phiếu ke-sach/phieu/P-W85-*.md; ở ke-sach/README.md chỉ đọc mục 3, 5, 6, 8. Mở ke-sach/goc/index.html bằng trình duyệt thật, xem ke-sach/tham-khao/mang-mau.webp và ảnh của phiếu ở cỡ 100 %. Không xem mẫu đợt 7 của phiếu khác.
-Dùng đúng ảnh phiếu ghi. Chỉ tạo ảnh mới khi phiếu cho phép, theo mục 2. Sách, kệ, sơ đồ, biểu tượng, chữ là SVG và HTML do bạn viết: mảng màu mịn, phẳng, hai hoặc ba sắc độ, mép rõ, không viền.
-Làm theo thứ tự: ba phác thảo khối lớn quanh ảnh, chụp lại, chọn một, ghi lý do vào PR; rồi tô màu lấy từ ảnh; rồi mới thêm chi tiết.
+Đọc trọn ke-sach/dot-7.md và phiếu ke-sach/phieu/P-W85-*.md; ở ke-sach/README.md chỉ đọc mục 3, 5, 6, 8. Mở ke-sach/goc/index.html bằng trình duyệt thật, xem ke-sach/tham-khao/mang-mau.webp và ảnh mẫu phiếu dẫn ở cỡ 100 %. Không xem mẫu đợt 7 của phiếu khác.
+Ảnh mẫu CHỈ để học chất liệu và phong cách: không đưa lên trang, không cắt, không vẽ lại cảnh của nó. Tạo cảnh riêng ghi ở phiếu: nhiều nhất một ảnh AI theo mục 2, hoặc vẽ SVG. Sách, kệ, sơ đồ, biểu tượng, chữ là SVG và HTML do bạn viết: mảng màu mịn, phẳng, hai hoặc ba sắc độ, mép rõ, không viền.
+Làm theo thứ tự: ba phác thảo khối lớn quanh cảnh, chụp lại, chọn một, ghi lý do vào PR; rồi tô màu của phiếu; rồi mới thêm chi tiết.
 Sau mỗi bước chụp 1.440 và 390 px, tự nhìn lại như người lạ: ảnh và hình vẽ có thành một bức không. Sửa ít nhất ba lượt rồi mới nộp.
 Không kể chuyện, không đặt tên nhân vật, không nêu nỗi lo của người viết, không dạy cách viết.
 Kết thúc bằng: liên kết PR, ý của hình trong một câu, ô Nghiệm thu nào chưa đạt, câu hỏi cho TL nếu có.
@@ -150,8 +155,8 @@ Kết thúc bằng: liên kết PR, ý của hình trong một câu, ô Nghiệm
 ```text
 Bạn duyệt PR của phiếu P-W85 ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Bạn không phải phiên đã làm PR này.
 TRƯỚC KHI đọc phiếu: mở index.html bằng trình duyệt thật ở 1.440 px, nhìn màn hình đầu mười giây, ghi lại: thể loại gì, đây là thứ gì, nó làm được gì, chỗ nào trông như dán ảnh vào.
-Rồi mới đọc ke-sach/dot-7.md và phiếu ke-sach/phieu/P-W85-*.md, mở ke-sach/goc/ và ke-sach/tham-khao/mang-mau.webp để so. Kiểm từng ô ở mục 6 tại 360, 390, 768, 1.440, 1.920 px; đo tương phản chữ trên ảnh ở chỗ xấu nhất; thử bàn phím, giảm chuyển động, tắt JavaScript, chặn ảnh.
-Lỗi Chặn: sai ảnh, thừa ảnh, tạo ảnh khi phiếu không cho; ảnh có mặt người hay chữ; lớp mờ, nhòe, quầng sáng; khung khâu đứt nét; thiếu phần chung ở mục 4; chữ dưới 4,5 : 1; có nhân vật tên riêng, cốt truyện, mẹo viết; nói quá điều app làm được hoặc thiếu «Đang làm».
+Rồi mới đọc ke-sach/dot-7.md và phiếu ke-sach/phieu/P-W85-*.md, mở ke-sach/goc/, ke-sach/tham-khao/mang-mau.webp và ke-sach/tham-khao/phong-cach/ để so. Kiểm từng ô ở mục 6 tại 360, 390, 768, 1.440, 1.920 px; đo tương phản chữ trên ảnh ở chỗ xấu nhất; thử bàn phím, giảm chuyển động, tắt JavaScript, chặn ảnh.
+Lỗi Chặn: dùng ảnh trong bộ mẫu, hoặc vẽ lại gần giống một ảnh mẫu; sai cảnh; quá một ảnh AI; ảnh có mặt người hay chữ; lớp mờ, nhòe, quầng sáng; khung khâu đứt nét; thiếu phần chung ở mục 4; chữ dưới 4,5 : 1; có nhân vật tên riêng, cốt truyện, mẹo viết; nói quá điều app làm được hoặc thiếu «Đang làm».
 Không sửa mã, không gộp. Đăng một Review: dòng đầu «Đạt» hoặc «Cần sửa» kèm commit đủ 40 ký tự; điều đã ghi lúc đầu; rồi mục Chặn, Nên sửa, mỗi mục có cách tái hiện.
 Đẹp hay xấu để chủ dự án chọn.
 ```

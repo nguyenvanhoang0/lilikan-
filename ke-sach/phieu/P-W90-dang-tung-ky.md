@@ -1,8 +1,8 @@
 # P-W90 · Trang thể loại · Đăng từng kỳ
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,7 +17,13 @@
 
 ## Ảnh
 
-Chưa có ảnh sẵn: phiếu này **được tạo một ảnh mới** theo mục 2 của trang đợt. Cảnh: đàn én đậu thành hàng trên dây điện, trời sớm xanh lam chuyển kem thành hai, ba dải phẳng, ngọn cây và mái ngói thấp ở mép dưới. Bảng màu: `#23408E`, `#6F93C9`, `#CFE0EA`, `#F7E3C4`, `#1B2440`. Không tạo được ảnh thì nhận phiếu khác.
+**Cảnh:** Đàn én đậu thành hàng trên dây điện, trời sớm chia hai, ba dải phẳng, ngọn cây và mái ngói thấp ở mép dưới.
+
+**Màu gợi ý:** `#23408E` lam, `#6F93C9` lam nhạt, `#CFE0EA` trời, `#F7E3C4` kem, `#1B2440` than.
+
+**Lấy chất liệu từ:** [`ho-sen-duoi-lieu`](../tham-khao/phong-cach/ho-sen-duoi-lieu.webp). Xem cách phần trống được giữ thật phẳng. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
 
 **Đặt ảnh:** ảnh ngang tràn chiều rộng màn hình đầu, nửa trên thoáng cho chữ.
 

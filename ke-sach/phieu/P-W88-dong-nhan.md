@@ -1,8 +1,8 @@
 # P-W88 · Trang thể loại · Đồng nhân
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,15 +17,21 @@
 
 ## Ảnh
 
-Ảnh của trang: [`rung-day-leo-hoa-cam`](../../thiet-ke/tai-nguyen/anh/web/rung-day-leo-hoa-cam-1600.webp) (bản nhỏ `rung-day-leo-hoa-cam-800.webp`). Màu chính trong ảnh: `#102C29`, `#2D534E`, `#EA7246`, `#568676`, `#5E682E`, `#E0B77A`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Đường mòn chạy giữa đồi hoa tím rồi rẽ đôi: nhánh thẳng có những cọc mốc đều nhau, nhánh kia chưa có dấu chân, hoa mọc sát hai bên.
 
-**Đặt ảnh:** ảnh ngang, phần tối bên phải là chỗ cho chữ. Tím nhạt của gáy dùng cho phần viết thêm.
+**Màu gợi ý:** `#B9B4F5` tím nhạt, `#5C4FA3` tím, `#6F9A6A` lục, `#E9C27A` đường đất, `#FBF4E8` nền.
+
+**Lấy chất liệu từ:** [`rung-day-leo-hoa-cam`](../tham-khao/phong-cach/rung-day-leo-hoa-cam.webp). Xem cách vài bông hoa to được vẽ kỹ, còn lại là mảng. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng, ngã rẽ nằm lệch trái, đồi hoa thoáng bên phải cho chữ.
 
 ## Sơ đồ nối vào ảnh
 
-Thân cây có sẵn trong rừng là tác phẩm gốc; dây leo nở hoa là phần viết thêm. Phần sau vẽ một thân thẳng phẳng mang các mốc của nguyên tác, một dây leo rẽ ra ở một mốc rồi tự nở hoa; tắt nút «Phần của tôi» thì chỉ còn thân. Nhãn: «Nguyên tác», «Phần của tôi», «Rẽ ở Chương 12».
+Hai nhánh đường đi ra khỏi mép dưới của ảnh: nhánh thẳng mang các mốc của nguyên tác, nhánh rẽ tự mọc hoa ở mỗi Chương viết thêm; tắt nút «Phần của tôi» thì chỉ còn nhánh thẳng. Nhãn: «Nguyên tác», «Phần của tôi», «Rẽ ở Chương 12».
 
-**Tránh:** Nhân vật, trang phục, dấu hiệu của tác phẩm có thật.
+**Tránh:** Nhân vật, trang phục, dấu hiệu của tác phẩm có thật; biển chỉ đường có chữ trong ảnh.
 
 ## Lilikan làm được gì ở đây
 

@@ -1,8 +1,8 @@
 # P-W89 · Trang thể loại · Đời thường
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,13 +17,19 @@
 
 ## Ảnh
 
-Ảnh của trang: [`chim-xanh-ben-vo-dat`](../../thiet-ke/tai-nguyen/anh/web/chim-xanh-ben-vo-dat-1600.webp) (bản nhỏ `chim-xanh-ben-vo-dat-800.webp`). Màu chính trong ảnh: `#A1B098`, `#8E5035`, `#C6D0BF`, `#526940`, `#8E7E68`, `#1E231B`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Hiên nhà buổi chiều: chiếc xe đạp dựng vào tường, ấm nước trên ghế con, chậu cây, đôi dép ở bậc cửa. Tường trơn chiếm hơn nửa khung.
 
-**Đặt ảnh:** ảnh dọc ở nửa phải, cao hết màn hình đầu. Tường lục nhạt trong ảnh kéo phẳng sang nửa trái làm nền cho chữ, để ảnh không có mép.
+**Màu gợi ý:** `#FF8A4C` cam, `#F6D3A8` tường, `#8A4B32` nâu, `#4E7F73` lục lam, `#FFF4E2` kem.
+
+**Lấy chất liệu từ:** [`chim-xanh-ben-vo-dat`](../tham-khao/phong-cach/chim-xanh-ben-vo-dat.webp). Xem cách bóng nắng cắt đồ vật thành hai phần sáng, tối. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang hoặc vuông ở nửa phải; màu tường trong ảnh kéo phẳng sang nửa trái làm nền cho chữ, để ảnh không có mép.
 
 ## Sơ đồ nối vào ảnh
 
-Vò đất, bát nước, cành quả là đồ vật trong nhà, mỗi thứ gắn với một thói quen của một người. Phần sau: bốn đồ vật phẳng đứng trên bệ, bấm một thứ thì mở một thẻ hồ sơ ngắn và một sợi chỉ nối sang người quen. Nhãn: «Người bà», «Tưới cây lúc sáu giờ», «Nhà ở cuối phố», «Bạn cùng bàn».
+Xe đạp, ấm nước, chậu cây, đôi dép mỗi thứ gắn với một thói quen của một người. Phần sau: bốn đồ vật phẳng đứng trên bệ, bấm một thứ thì mở một thẻ hồ sơ ngắn và sợi chỉ đỏ nối sang người quen. Nhãn: «Người bà», «Tưới cây lúc sáu giờ», «Nhà ở cuối phố», «Bạn cùng bàn».
 
 **Tránh:** Cốc cà phê cạnh cửa sổ, mèo ngủ, ảnh chân dung tròn.
 

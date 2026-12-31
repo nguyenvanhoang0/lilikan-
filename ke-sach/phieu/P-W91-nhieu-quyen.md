@@ -1,8 +1,8 @@
 # P-W91 · Trang thể loại · Nhiều Quyển
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,9 +17,15 @@
 
 ## Ảnh
 
-Ảnh của trang: [`dong-co-vach-da`](../../thiet-ke/tai-nguyen/anh/web/dong-co-vach-da-1600.webp) (bản nhỏ `dong-co-vach-da-800.webp`). Màu chính trong ảnh: `#3E505F`, `#789266`, `#9EADBD`, `#DCE0E5`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Một dải bờ biển dài: hải đăng ở đầu này, bến cảng nhỏ ở giữa, đồi thông ở đầu kia. Khổ rất ngang, mỗi phần ba của tranh có một điểm nhìn riêng.
 
-**Đặt ảnh:** ảnh chạy **liền qua ba gáy sách lớn** đứng cạnh nhau, như bộ sách mà xếp đủ mới thấy trọn bức tranh. Ba gáy cao gần hết màn hình đầu, cách nhau một khe hẹp; bên trái là chữ trên nền giấy.
+**Màu gợi ý:** `#F4EAD5` giấy, `#2E6E7E` biển, `#A9C7B5` lục nhạt, `#C4553B` gạch, `#2B3A42` than.
+
+**Lấy chất liệu từ:** [`dong-co-vach-da`](../tham-khao/phong-cach/dong-co-vach-da.webp). Xem cách cảnh rộng vẫn ít chi tiết. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh chạy **liền qua ba gáy sách lớn** đứng cạnh nhau, như bộ sách mà xếp đủ mới thấy trọn bức tranh: mỗi gáy một phần ba. Ba gáy cao gần hết màn hình đầu, cách nhau một khe hẹp; bên trái là chữ trên nền giấy.
 
 ## Sơ đồ nối vào ảnh
 

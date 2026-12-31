@@ -1,8 +1,8 @@
 # P-W87 · Trang thể loại · Lịch sử
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,13 +17,19 @@
 
 ## Ảnh
 
-Ảnh của trang: [`vach-nui-hoang-hon`](../../thiet-ke/tai-nguyen/anh/web/vach-nui-hoang-hon-1600.webp) (bản nhỏ `vach-nui-hoang-hon-800.webp`). Màu chính trong ảnh: `#382B31`, `#763F3A`, `#FC9940`, `#976386`, `#E3662C`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Bờ sông sạt lộ, nhìn ngang vào mặt cắt của đất: lớp trên là rễ tre, giữa là gạch và mảnh gốm, dưới là cọc gỗ; trên cùng là bãi cỏ với một cổng làng nhỏ ở xa.
 
-**Đặt ảnh:** ảnh ngang tràn chiều rộng. Chữ đặt trên phần đá tối ở dưới, hoặc trên mảng nâu đỏ phẳng nối liền với đá.
+**Màu gợi ý:** `#7A1E1E` nâu đỏ, `#B5653A` gạch, `#D9A766` đất vàng, `#5E6B4A` tre, `#F5E8CF` kem.
+
+**Lấy chất liệu từ:** [`chim-xanh-ben-vo-dat`](../tham-khao/phong-cach/chim-xanh-ben-vo-dat.webp). Xem cách gốm và đất chỉ là hai, ba mảng nâu cong rộng. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng; bãi cỏ và trời ở phần trên cho chữ, mặt cắt đất ở phần dưới.
 
 ## Sơ đồ nối vào ảnh
 
-Những khe nứt dọc chia vách đá thành từng dải; mỗi dải là một cách ghi thời gian. Phần sau: ba dải đá phẳng đứng cạnh nhau là niên hiệu, âm lịch, dương lịch, một đường ngang cắt qua cả ba chỉ cùng một ngày; kéo đường lên xuống thì cả ba đổi. Nhãn: «Năm thứ ba», «30 tháng Chạp», «25 tháng 1».
+Ba lớp đất đi tiếp ra khỏi mép ảnh thành ba dải phẳng: niên hiệu, âm lịch, dương lịch. Một cọc đứng cắt qua cả ba chỉ cùng một ngày; kéo cọc sang ngang thì cả ba đổi. Nhãn: «Năm thứ ba», «30 tháng Chạp», «25 tháng 1».
 
 **Tránh:** Giấy cũ cháy mép, triện đỏ giả, võ tướng, thành quách Trung Hoa; tên vua, niên hiệu có thật mà không đối chiếu.
 
