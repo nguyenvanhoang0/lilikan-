@@ -1,10 +1,8 @@
 # Kho web Lilikan · Hướng dẫn cho người và AI viết mã
 
-**Đợt 5 «Kệ sách», phiếu P-W50 đến P-W62, đang mở:** chỉ đọc [`ke-sach/README.md`](ke-sach/README.md) và phiếu của mình trong `ke-sach/phieu/`. Mọi hình là SVG tự vẽ, không dùng ảnh tạo bằng AI.
+**Đợt 7 «Mảng màu», phiếu P-W77 đến P-W93, đang mở:** đọc [`ke-sach/dot-7.md`](ke-sach/dot-7.md) và phiếu của mình trong `ke-sach/phieu/`. Trang chủ gốc ở [`ke-sach/goc/`](ke-sach/goc/). Ảnh AI chỉ dùng đúng ảnh phiếu ghi.
 
-**Đợt 5 «Kệ sách», phiếu P-W50 đến P-W62, đang mở:** chỉ đọc [`ke-sach/README.md`](ke-sach/README.md) và phiếu của mình trong `ke-sach/phieu/`. Mọi hình là SVG tự vẽ, không dùng ảnh tạo bằng AI.
-
-**Đợt 6 «Kệ sách, tầng hai», phiếu P-W63 đến P-W76, đang mở:** đọc [`ke-sach/README.md`](ke-sach/README.md), [`ke-sach/dot-6.md`](ke-sach/dot-6.md) và phiếu của mình trong `ke-sach/phieu/`.
+**Đợt 5 và 6, phiếu P-W50 đến P-W76:** đã có mẫu ở đủ các phiếu, **không nhận thêm.** Sửa mẫu cũ thì theo [`ke-sach/README.md`](ke-sach/README.md).
 
 **Đợt 4, phiếu P-W37 đến P-W49:** chỉ đọc [`khong-khi/README.md`](khong-khi/README.md) và phiếu của mình trong `khong-khi/phieu/`. Đợt này đứng riêng, không theo quy tắc trong `thiet-ke/`.
 
