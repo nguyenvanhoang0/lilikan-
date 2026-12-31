@@ -2,7 +2,7 @@
 
 - **Tạo lúc** 2026-12-31 11:15 (UTC+07:00)
 - **Lệnh** Chủ dự án 31/12 11:00: thêm biến thể theo quốc gia, địa điểm (ngôn tình Pháp, truyện teen, fantasy phương Tây, fantasy phương Đông, kiến trúc trung cổ, thời kỳ hơi nước…); lập ma trận trước khi viết phiếu.
-- **Trạng thái** Chờ chủ dự án chọn. **Chưa có phiếu nào ở đây để nhận.**
+- **Trạng thái** Để sau: chủ dự án sẽ nói chi tiết ý tưởng (31/12 16:06), có thể đổi cả ma trận. **Chưa có phiếu nào ở đây để nhận.**
 
 ## 1. Ma trận
 
