@@ -31,6 +31,8 @@ Mẫu chất liệu: [sáu mảnh cắt ở cỡ thật](tham-khao/mang-mau.webp
 
 **Bộ ảnh của chủ dự án chỉ để học chất liệu và phong cách.** Mười ba ảnh xem ở [`tham-khao/phong-cach/`](tham-khao/phong-cach/). Không đưa ảnh nào trong đó lên trang, kể cả cắt nhỏ, lật, đổi màu; không vẽ lại cảnh, bố cục hay vật trong ảnh; không đưa ảnh vào công cụ để biến đổi từ nó. Được cho công cụ xem làm mẫu **phong cách,** nếu ảnh ra là một cảnh khác hẳn.
 
+**Hình của mười mẫu cũ thì được dùng thẳng** (chủ dự án 31/12 11:00): P-W15, 16, 18, 19, 23, 24, 26, 42, 43, 46. Hình nào cho trang nào và dùng ra sao: [`anh-duoc-dung/`](anh-duoc-dung/README.md). Phiếu có tên ở đó chọn **một:** hình này, hoặc cảnh riêng dưới đây.
+
 **Mỗi trang có một cảnh riêng,** ghi ở phiếu. Cảnh đó tạo bằng AI hoặc vẽ SVG đều được.
 
 | Được | Không |
@@ -119,7 +121,7 @@ Phần giữa tự do. Mười ba trang **không** cùng một bố cục: phi�
 
 ## 6. Nghiệm thu chung
 
-- [ ] Đúng cảnh ghi ở phiếu, nhiều nhất một ảnh AI. Không mặt người, không chữ trong ảnh.
+- [ ] Đúng cảnh ghi ở phiếu, hoặc đúng hình dành cho phiếu ở `anh-duoc-dung/`; nhiều nhất một ảnh AI. Không mặt người, không chữ trong ảnh.
 - [ ] **Không có ảnh nào của bộ mẫu trên trang,** nguyên hay cắt; đặt cảnh của trang cạnh mười ba ảnh mẫu thì là một cảnh khác.
 - [ ] **Phép thử cùng chất liệu:** `canh-mau.png` đưa cho một phiên chưa đọc phiếu, hỏi hình nào khác cách vẽ với các hình còn lại. Chép câu trả lời vào PR.
 - [ ] Che ảnh đi, phần còn lại vẫn là một trang đẹp và đủ nghĩa.
@@ -143,7 +145,7 @@ Bạn nhận phiếu P-W85 của trang web Lilikan, công cụ viết truyện d
 Mọi thứ ở kho nguyenvanhoang0/lilikan- (dấu gạch ngang ở cuối là một phần của tên). Lấy main mới nhất. Không có quyền đẩy thì dừng, báo lại.
 Tìm PR đang mở có mã P-W85 ở kho đó; có rồi thì dừng, báo lại. Chưa có thì mở PR nháp ngay.
 Đọc trọn ke-sach/dot-7.md và phiếu ke-sach/phieu/P-W85-*.md; ở ke-sach/README.md chỉ đọc mục 3, 5, 6, 8. Mở ke-sach/goc/index.html bằng trình duyệt thật, xem ke-sach/tham-khao/mang-mau.webp và ảnh mẫu phiếu dẫn ở cỡ 100 %. Không xem mẫu đợt 7 của phiếu khác.
-Ảnh mẫu CHỈ để học chất liệu và phong cách: không đưa lên trang, không cắt, không vẽ lại cảnh của nó. Tạo cảnh riêng ghi ở phiếu: nhiều nhất một ảnh AI theo mục 2, hoặc vẽ SVG. Sách, kệ, sơ đồ, biểu tượng, chữ là SVG và HTML do bạn viết: mảng màu mịn, phẳng, hai hoặc ba sắc độ, mép rõ, không viền.
+Ảnh mẫu CHỈ để học chất liệu và phong cách: không đưa lên trang, không cắt, không vẽ lại cảnh của nó. Tạo cảnh riêng ghi ở phiếu: nhiều nhất một ảnh AI theo mục 2, hoặc vẽ SVG. Phiếu có tên ở ke-sach/anh-duoc-dung/README.md thì được dùng hình dành cho nó thay cho cảnh riêng. Sách, kệ, sơ đồ, biểu tượng, chữ là SVG và HTML do bạn viết: mảng màu mịn, phẳng, hai hoặc ba sắc độ, mép rõ, không viền.
 Làm theo thứ tự: ba phác thảo khối lớn quanh cảnh, chụp lại, chọn một, ghi lý do vào PR; rồi tô màu của phiếu; rồi mới thêm chi tiết.
 Sau mỗi bước chụp 1.440 và 390 px, tự nhìn lại như người lạ: ảnh và hình vẽ có thành một bức không. Sửa ít nhất ba lượt rồi mới nộp.
 Không kể chuyện, không đặt tên nhân vật, không nêu nỗi lo của người viết, không dạy cách viết.
