@@ -7,7 +7,7 @@ Mười bảy phiếu độc lập, nhận song song, một phiên một phiếu
 
 ## 1. Trang chủ gốc và chất liệu mới
 
-[P-W65 · Kệ sách thêu](goc/index.html) là trang chủ gốc: xem [ảnh màn rộng](goc/1440.webp), [ảnh màn hẹp](goc/390.webp). Giữ bộ khung, thay chất liệu.
+[P-W65 · Kệ sách thêu](goc/index.html) là trang chủ gốc: xem [ảnh màn rộng](goc/1440.webp), [ảnh màn hẹp](goc/390.webp). Giữ bộ khung, thay chất liệu. **Chưa phải bản chốt** (chủ dự án 31/12 16:06): đây là bản để làm tiếp, trang chủ còn có thể đổi.
 
 | Giữ | Đổi | Bỏ |
 |---|---|---|
