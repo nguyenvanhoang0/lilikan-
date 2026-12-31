@@ -35,6 +35,6 @@ Chủ dự án cung cấp ngày 29/12/2026 và 31/12/2026. Đây là tệp gốc
 | [`phong-canh/phe-tich-trang-tim.png`](phong-canh/phe-tich-trang-tim.png) | Phế tích đá quanh hồ tròn dưới trăng tím, có nét trang trí vàng. Khổ dọc | 1024 × 1536 | image(20261021-084546).png |
 | [`tinh-vat/chim-xanh-ben-vo-dat.png`](tinh-vat/chim-xanh-ben-vo-dat.png) | Hai chim xanh trên vò đất nung, quả mọng và dương xỉ. Khổ dọc | 1024 × 1536 | Chim xanh bên vò đất nung.png |
 
-**Nguồn ảnh ngày 31/12:** sáu ảnh có tên gốc tiếng Việt kèm thông tin C2PA ghi tạo bằng ChatGPT. Sáu ảnh có tên gốc `image(…)` không kèm thông tin nguồn, chờ chủ dự án xác nhận.
+**Nguồn ảnh ngày 31/12:** chủ dự án tạo tất cả bằng ChatGPT. Sáu ảnh có tên gốc `image(…)` không kèm thông tin nguồn trong tệp; chủ dự án xác nhận ngày 31/12/2026.
 
 **Nguồn ảnh ngày 29/12:** chủ dự án tạo tất cả bằng ChatGPT. Ảnh `qua-mong-va-la.png` được sao chép thay vì tải xuống nên tệp không kèm thông tin nguồn; chủ dự án xác nhận ngày 29/12/2026.
