@@ -3,6 +3,8 @@
 - **Tạo lúc** 2026-12-30 15:20 (UTC+07:00)
 - **Lệnh** Chủ dự án 30/12 15:03 và 15:04: web đang đúng hướng, nhưng nhiều màn dùng ảnh trông quá AI (P-W37, 38, 39, 41, 44, 45, 49). Trang chính là Lilikan với những giá sách; bấm một cuốn, hoặc vào bằng từ khóa tương ứng, thì tới trang thể loại. Các mẫu đẹp, dùng làm tham khảo về **hình**, nội dung chưa đúng: P-W02, 15, 18, 23, 24. Mẫu P-W46 cũng rất ổn.
 
+**Đang mở là [đợt 7 «Mảng màu»](dot-7.md),** phiếu P-W77 đến P-W93. Đợt đó cho dùng ảnh AI có giới hạn và thay mục 1, 2, 4, 7, 9, 10 dưới đây.
+
 **Đợt 6, phiếu P-W63 đến P-W76, dùng chung quy tắc ở đây;** phần thêm ở [dot-6.md](dot-6.md).
 
 **Đợt này đứng riêng.** Quy tắc ở tệp này và ở phiếu. Nội dung vẫn theo tinh thần đợt 4: không khí và công cụ, không dẫn vào một câu chuyện hay một cách làm.
