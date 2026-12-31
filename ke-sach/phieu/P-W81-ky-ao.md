@@ -1,8 +1,8 @@
 # P-W81 · Trang thể loại · Kỳ ảo
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,15 +17,21 @@
 
 ## Ảnh
 
-Ảnh của trang: [`phe-tich-trang-tim`](../../thiet-ke/tai-nguyen/anh/web/phe-tich-trang-tim-1600.webp) (bản nhỏ `phe-tich-trang-tim-800.webp`). Màu chính trong ảnh: `#7E6B80`, `#CAB0A9`, `#2D283F`, `#4F476A`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Cây cầu đá nhiều nhịp bắc qua một thung lũng cỏ, bên kia là ngôi làng nhỏ mái nhọn nép vào sườn đồi. Nhìn từ trên cao, trời quang, gần trưa.
 
-**Đặt ảnh:** ảnh dọc đứng ở nửa phải, cao hết màn hình đầu, sát mép trên, dưới và phải như một trang sách mở. Cắt khung để bớt các vòng và sao vàng mảnh ở mép ảnh. Nửa trái là mảng chàm phẳng, chữ kem.
+**Màu gợi ý:** `#1F2A5A` chàm, `#5E7F86` lam xám, `#8FA66B` cỏ, `#D9B27C` đá, `#F3E6CC` kem.
+
+**Lấy chất liệu từ:** [`dong-co-vach-da`](../tham-khao/phong-cach/dong-co-vach-da.webp). Xem cách cỏ và đá chỉ gồm vài mảng to, mép gọn. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng, thung lũng ở nửa dưới, trời thoáng ở nửa trên cho chữ. Làng nằm lệch phải.
 
 ## Sơ đồ nối vào ảnh
 
-Hồ tròn trong ảnh là tâm. Từ mép hồ, ba vòng cung phẳng lan sang nửa trái: nơi nhỏ nằm trong nơi lớn, một đường dẫn sang nơi khác. Nhãn chung: «Vương quốc», «Thành cũ», «Hồ tròn», «Ba ngày đường».
+Con đường qua cầu chạy ra khỏi mép dưới của ảnh, thành một đường phẳng đi qua ba vùng lồng nhau: nơi nhỏ nằm trong nơi lớn, một nhánh dẫn sang nơi khác. Nhãn chung: «Vương quốc», «Thung lũng», «Làng bên cầu», «Ba ngày đường».
 
-**Tránh:** Vẽ thêm lâu đài, rồng, sao bốn cánh, hoa văn vàng vào quanh ảnh.
+**Tránh:** Lâu đài, rồng, trăng to, sao bốn cánh, hoa văn vàng.
 
 ## Lilikan làm được gì ở đây
 

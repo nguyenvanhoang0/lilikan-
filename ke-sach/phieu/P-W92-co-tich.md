@@ -1,8 +1,8 @@
 # P-W92 · Trang thể loại · Cổ tích
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,13 +17,19 @@
 
 ## Ảnh
 
-Ảnh của trang: [`thac-rung-nhiet-doi`](../../thiet-ke/tai-nguyen/anh/web/thac-rung-nhiet-doi-1600.webp) (bản nhỏ `thac-rung-nhiet-doi-800.webp`). Màu chính trong ảnh: `#1E3C25`, `#3A6F2B`, `#79A933`, `#B7CD4B`, `#C9E0C6`, `#8BB899`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Sườn đồi sáu thửa bậc thang, mỗi thửa một thứ: cái giếng, cây khế, ao sen, tổ chim, đống rơm, thuyền giấy trong rãnh nước. Nhìn chếch từ trên, vui, tròn.
 
-**Đặt ảnh:** ảnh ngang tràn chiều rộng; tàu dương xỉ lớn ở bên trái như tấm rèm. Hai tàu lá vẽ SVG cùng màu mọc tiếp ra ngoài mép ảnh, che lên phần chữ một chút.
+**Màu gợi ý:** `#D9482B` son, `#F2B134` vàng, `#3F8F5B` lục, `#27385C` chàm, `#FFF0CF` kem.
+
+**Lấy chất liệu từ:** [`thac-rung-nhiet-doi`](../tham-khao/phong-cach/thac-rung-nhiet-doi.webp). Xem cách lá chồng lớp bằng ba sắc lục; bớt chi tiết đi một nửa. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng, sườn đồi ở nửa dưới và bên phải, trời kem phẳng cho chữ.
 
 ## Sơ đồ nối vào ảnh
 
-Thác chảy xuống từng tầng, mỗi tầng một truyện nhỏ. Phần sau: thác phẳng đổ qua sáu bậc đá, mỗi bậc một truyện trong tập; kéo bậc này lên trên bậc kia để đổi thứ tự. Nhãn: «Con quạ», «Cái giếng», «Quả vàng», «Con ốc».
+Sáu thửa ruộng tách ra khỏi ảnh ở phần sau, thành sáu bậc phẳng, mỗi bậc một truyện trong tập; kéo bậc này lên trên bậc kia để đổi thứ tự. Nhãn: «Cái giếng», «Cây khế», «Con ốc», «Con quạ».
 
 **Tránh:** Công chúa, lâu đài, đũa thần, mặt cười trên đồ vật; cảnh của một truyện có thật.
 

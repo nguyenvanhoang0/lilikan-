@@ -1,8 +1,8 @@
 # P-W86 · Trang thể loại · LitRPG
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,15 +17,21 @@
 
 ## Ảnh
 
-Ảnh của trang: [`cot-thach-anh-tim`](../../thiet-ke/tai-nguyen/anh/web/cot-thach-anh-tim-1600.webp) (bản nhỏ `cot-thach-anh-tim-800.webp`). Màu chính trong ảnh: `#819DC7`, `#392F55`, `#ACBFD8`, `#EAD7C9`, `#766093`, `#A38C97`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Một cây lớn đứng một mình trên đồi, thân tách ba nhánh, mỗi nhánh đeo một loại quả hình khối và màu khác nhau; vài quả còn là nụ.
 
-**Đặt ảnh:** ảnh dọc ở nửa phải, cao hết màn hình đầu. Cắt khung để bớt các vòng và sao vàng ở mép. Nửa trái là mảng tím than phẳng; bạc hà chỉ dùng cho con số và nhánh đang mở.
+**Màu gợi ý:** `#4BD0A0` bạc hà, `#1E3B4A` lam than, `#7C6BD6` tím, `#F4B740` vàng, `#EFF6EC` nền.
+
+**Lấy chất liệu từ:** [`cot-thach-anh-tim`](../tham-khao/phong-cach/cot-thach-anh-tim.webp). Xem cách các mặt vát được chia bằng đường thẳng; bỏ vân đá, vòng và sao vàng. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh vuông hoặc dọc ở nửa phải, trời phẳng quanh tán cây hòa vào nền trang. Bạc hà chỉ dùng cho con số và nhánh đang mở.
 
 ## Sơ đồ nối vào ảnh
 
-Các mặt vát của tinh thể là ô của cây kỹ năng. Phần sau vẽ một tinh thể phẳng lớn, mỗi mặt một kỹ năng; sang cảnh kế thì thêm một mặt sáng lên, bảng chỉ số cạnh đó đổi theo. Nhãn: «Cấp 11 → 12», «Sức mạnh», «Nhanh nhẹn», «Mới mở ở Cảnh 2».
+Một cành vươn ra ngoài mép ảnh thành cây kỹ năng phẳng: quả chín là kỹ năng đã mở, nụ là chưa mở; sang cảnh kế thì một nụ chín, bảng chỉ số cạnh đó đổi theo. Nhãn: «Cấp 11 → 12», «Sức mạnh», «Nhanh nhẹn», «Mới mở ở Cảnh 2».
 
-**Tránh:** Giao diện trò chơi giả, chữ điểm ảnh, thanh máu, viền sáng.
+**Tránh:** Giao diện trò chơi giả, chữ điểm ảnh, thanh máu, viền sáng, tinh thể.
 
 ## Lilikan làm được gì ở đây
 

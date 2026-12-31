@@ -20,6 +20,8 @@ Chủ dự án cung cấp ngày 29/12/2026 và 31/12/2026. Đây là tệp gốc
 
 ## Phong cảnh và tĩnh vật, thêm ngày 31/12/2026
 
+**Chỉ để tham khảo chất liệu và phong cách, không dùng trực tiếp trên trang** (chủ dự án 31/12).
+
 | Tệp | Nội dung | Cỡ (px) | Tên gốc |
 |---|---|---|---|
 | [`phong-canh/bien-may-hoang-hon.png`](phong-canh/bien-may-hoang-hon.png) | Biển mây tím dưới hoàng hôn cam, vách đá bên phải | 1536 × 1024 | Biển mây tím dưới hoàng hôn.png |

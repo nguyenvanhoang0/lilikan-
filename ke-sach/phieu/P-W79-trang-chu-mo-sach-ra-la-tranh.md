@@ -1,8 +1,8 @@
 # P-W79 · Trang chủ · Mở sách ra là tranh
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -14,7 +14,7 @@ Trang chủ gần như không có tranh: nền phẳng, kệ, sách. Rê chuột
 
 ## Ảnh
 
-Dùng ảnh có sẵn làm bìa, theo bảng ở mục 3 của trang đợt; cắt khổ 3 : 4, rộng 360 px, mỗi bìa dưới 40 KB, chỉ tải khi cần. Phiếu này là **ngoại lệ** về số ảnh. Cuốn chưa có ảnh (Đăng từng kỳ) và tầng hai: bìa vẽ SVG. Không tạo ảnh mới.
+**Không ảnh AI.** Mười một bìa thể loại và bảy bìa tầng hai đều vẽ SVG, khổ 3 : 4, mỗi bìa một cảnh nhỏ bằng năm đến mười hai mảng màu; ý của từng cảnh lấy ở cột «Cảnh» mục 3 của trang đợt. Cả trang dưới 300 KB.
 
 ## Cách làm
 

@@ -1,8 +1,8 @@
 # P-W85 · Trang thể loại · Ngôn tình
 
-- **Tạo lúc** 2026-12-31 10:25 (UTC+07:00)
+- **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
 - **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
-- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng.
+- **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
 
@@ -17,15 +17,21 @@
 
 ## Ảnh
 
-Ảnh của trang: [`ho-sen-duoi-lieu`](../../thiet-ke/tai-nguyen/anh/web/ho-sen-duoi-lieu-1600.webp) (bản nhỏ `ho-sen-duoi-lieu-800.webp`). Màu chính trong ảnh: `#FDE7CB`, `#8FC4C9`, `#82907B`, `#DABD91`, `#C6D5D2`, `#586564`. Lấy màu trang từ đây, chỉnh độ đậm cho đủ tương phản.
+**Cảnh:** Con hẻm nhìn từ trên xuống, hai ban công đối diện nhau, giàn hoa giấy leo từ ban công này bắc sang ban công kia. Mỗi bên một chiếc ghế trống.
 
-**Đặt ảnh:** ảnh ngang tràn chiều rộng. Mặt nước xanh ngọc ở giữa là chỗ đặt tiêu đề, chữ mận đậm. Không phủ gì lên ảnh.
+**Màu gợi ý:** `#8C1C4A` mận, `#E58FA6` hồng, `#F7D9CF` hồng nhạt, `#4F7D6B` lục, `#FFF3E4` kem.
+
+**Lấy chất liệu từ:** [`ho-sen-duoi-lieu`](../tham-khao/phong-cach/ho-sen-duoi-lieu.webp). Xem cách cánh hoa và lá chỉ có ba sắc độ mà vẫn nhẹ. Không vẽ lại cảnh, bố cục hay vật của ảnh mẫu.
+
+Tạo bằng AI, nhiều nhất **một** ảnh, theo mục 2 của trang đợt; hoặc vẽ cả cảnh bằng SVG. Hai cách đều đạt.
+
+**Đặt ảnh:** ảnh ngang tràn chiều rộng, giàn hoa giấy là một dải cong phía trên, khoảng hẻm sáng ở giữa là chỗ cho tiêu đề.
 
 ## Sơ đồ nối vào ảnh
 
-Hai bông sen là hai người, vòng sóng giữa mặt nước là khoảng cách. Phần sau: hai hàng cánh hoa phẳng, hàng trên là người này nghĩ về người kia, hàng dưới là ngược lại; hai hàng xa dần rồi gần lại qua các Chương. Nhãn: «Cô ấy nghĩ», «Anh ấy nghĩ», «Hiểu lầm», «Gặp lại».
+Cánh hoa rơi từ giàn xuống dưới mép ảnh, xếp thành hai hàng phẳng: hàng trên là người này nghĩ về người kia, hàng dưới là ngược lại; hai hàng xa dần rồi gần lại qua các Chương. Nhãn: «Cô ấy nghĩ», «Anh ấy nghĩ», «Hiểu lầm», «Gặp lại».
 
-**Tránh:** Trái tim, đôi bóng người ôm nhau, chữ ký hoa bay; thêm nhân vật vào ảnh.
+**Tránh:** Trái tim, đôi bóng người, chữ ký hoa bay, cánh hoa bay khắp trang.
 
 ## Lilikan làm được gì ở đây
 

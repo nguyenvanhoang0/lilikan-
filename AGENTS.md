@@ -1,6 +1,6 @@
 # Kho web Lilikan · Hướng dẫn cho người và AI viết mã
 
-**Đợt 7 «Mảng màu», phiếu P-W77 đến P-W93, đang mở:** đọc [`ke-sach/dot-7.md`](ke-sach/dot-7.md) và phiếu của mình trong `ke-sach/phieu/`. Trang chủ gốc ở [`ke-sach/goc/`](ke-sach/goc/). Ảnh AI chỉ dùng đúng ảnh phiếu ghi.
+**Đợt 7 «Mảng màu», phiếu P-W77 đến P-W93, đang mở:** đọc [`ke-sach/dot-7.md`](ke-sach/dot-7.md) và phiếu của mình trong `ke-sach/phieu/`. Trang chủ gốc ở [`ke-sach/goc/`](ke-sach/goc/). Bộ ảnh mẫu chỉ để học chất liệu, không đưa lên trang; mỗi trang nhiều nhất một ảnh AI tự tạo.
 
 **Đợt 5 và 6, phiếu P-W50 đến P-W76:** đã có mẫu ở đủ các phiếu, **không nhận thêm.** Sửa mẫu cũ thì theo [`ke-sach/README.md`](ke-sach/README.md).
 
