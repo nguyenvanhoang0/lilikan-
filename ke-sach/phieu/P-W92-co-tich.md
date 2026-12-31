@@ -1,7 +1,7 @@
 # P-W92 · Trang thể loại · Cổ tích
 
 - **Tạo lúc** 2026-12-31 10:25, sửa 10:35 (UTC+07:00)
-- **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** sẵn sàng · **Cần có trước** không
+- **Đợt** Web đợt 7 «Mảng màu» · **Cỡ** M · **Trạng thái** tạm dừng, chưa nhận (chủ dự án 31/12) · **Cần có trước** không
 - **Lệnh** Chủ dự án 31/12 10:13: lấy trang P-W65 làm trang chủ gốc, vẫn chỉnh lại chất liệu; mở đợt 7; được dùng ảnh AI nhưng có giới hạn, ảnh theo phong cách bộ ảnh vừa đưa vào kho: các mảng màu mịn, phẳng. 10:26: không dùng trực tiếp ảnh gốc, chỉ lấy chất liệu và phong cách.
 
 Đọc [trang của đợt](../dot-7.md) trước, rồi phiếu này.
